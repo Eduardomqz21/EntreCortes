@@ -1,29 +1,71 @@
 <%- include('partials/header', { bodyClass: 'page-home' }) %>
 
-<!-- HERO PRINCIPAL -->
-<section class="hero-home" style="background-image: url('<%= sitio.hero.imagen %>');">
+<% const heroSlides = (sitio.hero.slides && sitio.hero.slides.length)
+     ? sitio.hero.slides
+     : [{ imagen: sitio.hero.imagen, alt: sitio.marca }]; %>
+
+<!-- HERO PRINCIPAL CON SLIDESHOW AUTOMÁTICO + KEN BURNS -->
+<section class="hero-home" id="heroSlider" data-autoplay="5500">
+  <div class="hero-slides" aria-hidden="true">
+    <% heroSlides.forEach((slide, idx) => { %>
+      <div
+        class="hero-slide <%= idx === 0 ? 'is-active' : '' %>"
+        style="background-image: url('<%= slide.imagen %>');"
+        data-slide-idx="<%= idx %>"
+      ></div>
+    <% }); %>
+  </div>
+
   <div class="hero-home-overlay"></div>
+
+  <!-- Partículas sutiles de brasas flotando -->
+  <div class="hero-embers" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
   <div class="hero-home-content">
-    <h1 class="hero-title"><%= sitio.hero.titulo %></h1>
-    <p class="hero-subtitle"><%= sitio.hero.subtitulo %></p>
-    <div class="hero-actions">
+    <h1 class="hero-title hero-animate" style="--delay: 0.1s;"><%= sitio.hero.titulo %></h1>
+    <p class="hero-subtitle hero-animate" style="--delay: 0.28s;"><%= sitio.hero.subtitulo %></p>
+    <div class="hero-actions hero-animate" style="--delay: 0.45s;">
       <a href="/servicios" class="btn-hero">CATERING</a>
       <a href="#catalogo-1" class="btn-hero">INVENTARIO</a>
     </div>
   </div>
+
+  <% if (heroSlides.length > 1) { %>
+    <div class="hero-slider-controls" aria-label="Controles de portada">
+      <% heroSlides.forEach((_slide, idx) => { %>
+        <button
+          type="button"
+          class="hero-dot <%= idx === 0 ? 'is-active' : '' %>"
+          data-hero-dot="<%= idx %>"
+          aria-label="Ver imagen <%= idx + 1 %>"
+        ></button>
+      <% }); %>
+    </div>
+  <% } %>
+
+  <a href="#catalogo-1" class="hero-scroll-cue" aria-label="Bajar al catálogo">
+    <span class="scroll-mouse"></span>
+  </a>
 </section>
 
-<!-- CATÁLOGO DE CATEGORÍAS -->
+<!-- CATÁLOGO DE CATEGORÍAS CON ANIMACIÓN EN CASCADA -->
 <section class="home-catalog-section" id="catalogo-1">
   <div class="container">
-    <div class="section-heading-dark">
+    <div class="section-heading-dark reveal-up">
       <h2><%= sitio.catalogoTitulo %></h2>
       <p><%= sitio.catalogoSubtitulo %></p>
     </div>
 
     <div class="category-grid">
-      <% categorias.forEach((cat) => { %>
-        <a href="/catalogo/<%= cat.slug %>" class="category-card">
+      <% categorias.forEach((cat, idx) => { %>
+        <a
+          href="/catalogo/<%= cat.slug %>"
+          class="category-card reveal-up"
+          style="--stagger: <%= (idx % 4) * 90 %>ms;"
+        >
           <div class="category-card-frame">
             <img src="<%= cat.imagenPortada %>" alt="<%= cat.nombre %>" loading="lazy" />
           </div>
@@ -35,16 +77,36 @@
   </div>
 </section>
 
-<!-- GALERÍA DE EVENTOS Y PARRILLA -->
+<!-- GALERÍA AUTOMÁTICA DESLIZANTE (MARQUEE CONTINUO + LIGHTBOX) -->
 <% if (galeria && galeria.length) { %>
 <section class="home-gallery-section" aria-label="Galería de eventos">
-  <div class="gallery-strip">
-    <% galeria.forEach((foto) => { %>
-      <figure class="gallery-item">
-        <img src="<%= foto.imagen %>" alt="<%= foto.titulo %>" loading="lazy" />
-        <figcaption><%= foto.titulo %></figcaption>
-      </figure>
-    <% }); %>
+  <div class="gallery-header reveal-up">
+    <span class="gallery-eyebrow">EXPERIENCIAS REALES</span>
+    <h3>NUESTROS EVENTOS Y MONTAJES</h3>
+  </div>
+
+  <div class="gallery-marquee" data-lightbox-group="home-gallery">
+    <div class="gallery-track">
+      <% for (let dup = 0; dup < 2; dup++) { %>
+        <% galeria.forEach((foto, idx) => { %>
+          <figure
+            class="gallery-slide-card"
+            data-lightbox-src="<%= foto.imagen %>"
+            data-lightbox-title="<%= foto.titulo %>"
+            data-lightbox-index="<%= idx %>"
+            tabindex="0"
+            role="button"
+            aria-label="Ampliar: <%= foto.titulo %>"
+          >
+            <img src="<%= foto.imagen %>" alt="<%= foto.titulo %>" loading="lazy" />
+            <figcaption>
+              <span><%= foto.titulo %></span>
+              <span class="zoom-icon" aria-hidden="true">+</span>
+            </figcaption>
+          </figure>
+        <% }); %>
+      <% } %>
+    </div>
   </div>
 </section>
 <% } %>

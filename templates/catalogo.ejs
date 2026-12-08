@@ -1,15 +1,15 @@
 <%- include('partials/header', { bodyClass: 'page-catalogo tema-' + categoria.temaFondo }) %>
 
-<!-- SPLIT HERO 50/50 DE CATEGORÍA -->
+<!-- SPLIT HERO 50/50 DE CATEGORÍA CON KEN BURNS -->
 <section class="catalog-hero">
   <div class="catalog-hero-media">
-    <img src="<%= categoria.imagenHero %>" alt="<%= categoria.tituloHero %>" />
+    <img src="<%= categoria.imagenHero %>" alt="<%= categoria.tituloHero %>" class="ken-burns-once" />
   </div>
   <div class="catalog-hero-panel">
-    <h1><%= categoria.tituloHero %></h1>
-    <div class="catalog-hero-line"></div>
+    <h1 class="hero-animate" style="--delay: 0.1s;"><%= categoria.tituloHero %></h1>
+    <div class="catalog-hero-line line-animate"></div>
     <% if (categoria.subtitulo) { %>
-      <p class="catalog-hero-subtitle"><%= categoria.subtitulo %></p>
+      <p class="catalog-hero-subtitle hero-animate" style="--delay: 0.28s;"><%= categoria.subtitulo %></p>
     <% } %>
   </div>
 </section>
@@ -56,21 +56,31 @@
   </div>
 </section>
 
-<!-- GRID DE PRODUCTOS -->
+<!-- GRID DE PRODUCTOS CON ANIMACIÓN AL DESPLAZARSE + LIGHTBOX -->
 <section class="catalog-grid-section tema-<%= categoria.temaFondo %>">
   <div class="container">
-    <div class="products-grid" id="productsGrid">
-      <% categoria.productos.forEach((prod) => { %>
+    <div class="products-grid" id="productsGrid" data-lightbox-group="catalogo">
+      <% categoria.productos.forEach((prod, idx) => { %>
         <article
-          class="product-card"
+          class="product-card reveal-up"
+          style="--stagger: <%= (idx % 3) * 70 %>ms;"
           data-nombre="<%= prod.nombre.toLowerCase() %>"
           data-subcat="<%= prod.subcategoria || '' %>"
         >
           <h2 class="product-title"><%= prod.nombre %></h2>
           <div class="product-divider"></div>
 
-          <div class="product-image-box">
+          <div
+            class="product-image-box is-zoomable"
+            data-lightbox-src="<%= prod.imagen %>"
+            data-lightbox-title="<%= prod.nombre %> — <%= typeof prod.renta === 'number' ? 'Renta: $' + prod.renta : 'Por cotizar' %>"
+            data-lightbox-index="<%= idx %>"
+            tabindex="0"
+            role="button"
+            aria-label="Ampliar foto de <%= prod.nombre %>"
+          >
             <img src="<%= prod.imagen %>" alt="<%= prod.nombre %>" loading="lazy" />
+            <span class="product-zoom-badge" aria-hidden="true">Ver</span>
           </div>
 
           <ul class="product-specs">
@@ -115,9 +125,9 @@
   </div>
 </section>
 
-<!-- CARRUSEL EDITORIAL (CRISTALERÍA) -->
+<!-- CARRUSEL EDITORIAL CON AUTO-PLAY (CRISTALERÍA) -->
 <% if (categoria.carrusel && categoria.carrusel.length) { %>
-<section class="editorial-carousel" aria-label="Destacados de cristalería">
+<section class="editorial-carousel reveal-up" id="editorialCarousel" data-autoplay="5200" aria-label="Destacados de cristalería">
   <div class="carousel-inner">
     <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
 
@@ -137,6 +147,10 @@
     <% categoria.carrusel.forEach((_slide, idx) => { %>
       <button type="button" class="carousel-dot <%= idx === 0 ? 'is-active' : '' %>" data-index="<%= idx %>" aria-label="Diapositiva <%= idx + 1 %>"></button>
     <% }); %>
+  </div>
+
+  <div class="carousel-progress-wrap" aria-hidden="true">
+    <div class="carousel-progress-fill" id="carouselProgressFill"></div>
   </div>
 </section>
 <% } %>

@@ -8,6 +8,11 @@
       "titulo": "PARRILLADAS",
       "descripcion": "Cortes selectos preparados al momento al calor de las brasas para que tus invitados vivan una experiencia inolvidable.",
       "imagen": "/img/servicios/parrilladas.jpg",
+      "imagenes": [
+        "/img/servicios/parrilladas.jpg",
+        "/img/galeria/galeria-2.jpg",
+        "/img/heroes/hero-cubiertos.png"
+      ],
       "items": [
         "Parrillada Mexicana",
         "Tacos de Cortes",
@@ -21,6 +26,11 @@
       "titulo": "BANQUETE",
       "descripcion": "Opciones versátiles y elegantes diseñadas para bodas, eventos corporativos y celebraciones sociales.",
       "imagen": "/img/servicios/banquete.jpg",
+      "imagenes": [
+        "/img/servicios/banquete.jpg",
+        "/img/heroes/hero-platos.png",
+        "/img/heroes/hero-cristaleria.png"
+      ],
       "items": [
         "Buffet Formal de 1, 2 y 3 Tiempos",
         "Buffet Italiano con Pizza a la Leña",
@@ -35,6 +45,11 @@
       "titulo": "SERVICIOS ADICIONALES",
       "descripcion": "Todo lo necesario para complementar tu celebración sin preocupaciones.",
       "imagen": "/img/servicios/adicionales.png",
+      "imagenes": [
+        "/img/servicios/adicionales.png",
+        "/img/galeria/galeria-4.png",
+        "/img/galeria/galeria-5.jpg"
+      ],
       "items": [
         "Organización de eventos",
         "Personal operativo (meseros, barras, etc.)",

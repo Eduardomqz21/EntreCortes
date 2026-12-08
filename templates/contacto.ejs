@@ -2,22 +2,22 @@
 
 <section class="contact-section">
   <div class="container contact-container">
-    <h1 class="contact-title">CONTACTO</h1>
+    <h1 class="contact-title hero-animate" style="--delay: 0.1s;">CONTACTO</h1>
 
     <div class="contact-columns">
-      <div class="contact-col">
+      <div class="contact-col reveal-up" style="--stagger: 0ms;">
         <h2>Dirección</h2>
         <a href="<%= sitio.contacto.mapaUrl %>" target="_blank" rel="noopener noreferrer" class="contact-underline-link">
           <%= sitio.contacto.direccion %>
         </a>
       </div>
 
-      <div class="contact-col">
+      <div class="contact-col reveal-up" style="--stagger: 100ms;">
         <h2>Email</h2>
         <a href="mailto:<%= sitio.contacto.email %>"><%= sitio.contacto.email %></a>
       </div>
 
-      <div class="contact-col">
+      <div class="contact-col reveal-up" style="--stagger: 200ms;">
         <h2>Tel</h2>
         <a href="tel:+<%= sitio.contacto.whatsappNumero %>"><%= sitio.contacto.telefonoTexto %></a>
         <div class="contact-wa-wrap">
@@ -34,7 +34,7 @@
     </div>
 
     <!-- Formulario directo conectado a POST /api/contacto -->
-    <div class="contact-form-card">
+    <div class="contact-form-card reveal-up" style="--stagger: 120ms;">
       <h3>Envíanos un mensaje directo</h3>
       <form id="contactForm" class="dark-form" novalidate>
         <div class="form-row">

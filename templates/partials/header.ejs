@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="/css/styles.css" />
 </head>
 <body class="<%= typeof bodyClass !== 'undefined' ? bodyClass : '' %>">
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="header-inner">
       <a href="/" class="brand-logo" aria-label="<%= sitio.marca %>">
         <img src="<%= sitio.logo %>" alt="<%= sitio.marca %>" width="172" height="90" />
@@ -43,6 +43,7 @@
         </ul>
       </nav>
     </div>
+    <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
   </header>
 
   <main class="site-main">

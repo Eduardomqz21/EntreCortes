@@ -1,9 +1,12 @@
 /**
  * Lógica del cliente — Entre Cortes Parrilla Urbana
- * Menú móvil, filtros de catálogo, carrusel, cotizador persistente y formulario de contacto
+ * Slideshows automáticos, scroll-reveal, lightbox, filtros, carrusel, cotizador y contacto
  */
 (function () {
   const STORAGE_KEY = 'entrecortes_cotizador_v1';
+
+  // Activar modo animaciones progresivas
+  document.documentElement.classList.add('js-anim');
 
   // ==========================================
   // UTILIDADES DE COTIZADOR (localStorage)
@@ -18,16 +21,21 @@
     }
   }
 
-  function guardarCotizador(items) {
+  function guardarCotizador(items, animar = false) {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
-    actualizarBadgeNavbar(items);
+    actualizarBadgeNavbar(items, animar);
   }
 
-  function actualizarBadgeNavbar(items = leerCotizador()) {
+  function actualizarBadgeNavbar(items = leerCotizador(), animar = false) {
     const badge = document.getElementById('navCotizadorCount');
     if (!badge) return;
     const totalPiezas = items.reduce((acc, it) => acc + (parseInt(it.cantidad, 10) || 0), 0);
     badge.textContent = String(totalPiezas);
+    if (animar) {
+      badge.classList.remove('is-popping');
+      void badge.offsetWidth;
+      badge.classList.add('is-popping');
+    }
   }
 
   function mostrarToast(texto) {
@@ -48,7 +56,35 @@
   }
 
   // ==========================================
-  // 1. MENÚ RESPONSIVO MÓVIL
+  // 1. HEADER SCROLL, PROGRESO Y VOLVER ARRIBA
+  // ==========================================
+  const siteHeader = document.getElementById('siteHeader');
+  const progressBar = document.getElementById('scrollProgressBar');
+  const backToTopBtn = document.getElementById('backToTop');
+
+  function actualizarEstadoScroll() {
+    const y = window.scrollY || document.documentElement.scrollTop;
+    if (siteHeader) siteHeader.classList.toggle('is-scrolled', y > 24);
+    if (backToTopBtn) backToTopBtn.classList.toggle('is-shown', y > 420);
+
+    if (progressBar) {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (y / docHeight) * 100)) : 0;
+      progressBar.style.width = `${pct.toFixed(1)}%`;
+    }
+  }
+
+  window.addEventListener('scroll', actualizarEstadoScroll, { passive: true });
+  actualizarEstadoScroll();
+
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // ==========================================
+  // 2. MENÚ RESPONSIVO MÓVIL
   // ==========================================
   const navToggle = document.getElementById('navToggle');
   const mainNav = document.getElementById('mainNav');
@@ -60,7 +96,207 @@
   }
 
   // ==========================================
-  // 2. FILTROS Y BÚSQUEDA EN CATÁLOGO
+  // 3. HERO SLIDESHOW AUTOMÁTICO (HOME)
+  // ==========================================
+  const heroSlider = document.getElementById('heroSlider');
+  if (heroSlider) {
+    const heroSlides = heroSlider.querySelectorAll('.hero-slide');
+    const heroDots = heroSlider.querySelectorAll('.hero-dot');
+    const intervalo = Number(heroSlider.dataset.autoplay) || 5500;
+
+    if (heroSlides.length > 1) {
+      let idxHero = 0;
+      let timerHero = null;
+
+      function activarHeroSlide(nuevoIdx) {
+        idxHero = (nuevoIdx + heroSlides.length) % heroSlides.length;
+        heroSlides.forEach((s, i) => {
+          s.classList.remove('is-active');
+          if (i === idxHero) {
+            void s.offsetWidth; // Reiniciar animación Ken Burns
+            s.classList.add('is-active');
+          }
+        });
+        heroDots.forEach((d, i) => d.classList.toggle('is-active', i === idxHero));
+      }
+
+      function iniciarHeroAuto() {
+        detenerHeroAuto();
+        timerHero = setInterval(() => activarHeroSlide(idxHero + 1), intervalo);
+      }
+
+      function detenerHeroAuto() {
+        if (timerHero) {
+          clearInterval(timerHero);
+          timerHero = null;
+        }
+      }
+
+      heroDots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          activarHeroSlide(Number(dot.dataset.heroDot || 0));
+          iniciarHeroAuto();
+        });
+      });
+
+      heroSlider.addEventListener('mouseenter', detenerHeroAuto);
+      heroSlider.addEventListener('mouseleave', iniciarHeroAuto);
+      iniciarHeroAuto();
+    }
+  }
+
+  // ==========================================
+  // 4. AUTO-SLIDERS DE FOTOS EN SERVICIOS
+  // ==========================================
+  document.querySelectorAll('.auto-slider').forEach((slider, sliderOffset) => {
+    const imgs = slider.querySelectorAll('.auto-slide-img');
+    const dots = slider.querySelectorAll('.auto-slider-dot');
+    if (imgs.length <= 1) return;
+
+    const ms = Number(slider.dataset.sliderInterval) || 4200;
+    let idx = 0;
+    let timer = null;
+
+    function mostrar(n) {
+      idx = (n + imgs.length) % imgs.length;
+      imgs.forEach((im, i) => {
+        im.classList.remove('is-active');
+        if (i === idx) {
+          void im.offsetWidth;
+          im.classList.add('is-active');
+        }
+      });
+      dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
+    }
+
+    function play() {
+      stop();
+      timer = setInterval(() => mostrar(idx + 1), ms);
+    }
+
+    function stop() {
+      if (timer) {
+        clearInterval(timer);
+        timer = null;
+      }
+    }
+
+    dots.forEach((dot) => {
+      dot.addEventListener('click', () => {
+        mostrar(Number(dot.dataset.slideTo || 0));
+        play();
+      });
+    });
+
+    slider.addEventListener('mouseenter', stop);
+    slider.addEventListener('mouseleave', play);
+
+    // Desfase suave para que no cambien los 3 sliders al mismo segundo exacto
+    setTimeout(play, sliderOffset * 900);
+  });
+
+  // ==========================================
+  // 5. SCROLL REVEAL (IntersectionObserver)
+  // ==========================================
+  const revealEls = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right');
+  if (revealEls.length > 0) {
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add('is-visible'));
+    }
+  }
+
+  // ==========================================
+  // 6. LIGHTBOX GLOBAL (GALERÍA Y PRODUCTOS)
+  // ==========================================
+  const lightboxModal = document.getElementById('lightboxModal');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+  const lightboxClose = document.getElementById('lightboxClose');
+  const lightboxPrev = document.getElementById('lightboxPrev');
+  const lightboxNext = document.getElementById('lightboxNext');
+
+  if (lightboxModal && lightboxImg) {
+    let grupoActual = [];
+    let indiceActual = 0;
+
+    function mostrarFotoLightbox(idx) {
+      if (!grupoActual.length) return;
+      indiceActual = (idx + grupoActual.length) % grupoActual.length;
+      const item = grupoActual[indiceActual];
+      lightboxImg.src = item.src;
+      lightboxImg.alt = item.title;
+      if (lightboxCaption) lightboxCaption.textContent = item.title;
+      const hayMultiples = grupoActual.length > 1;
+      if (lightboxPrev) lightboxPrev.hidden = !hayMultiples;
+      if (lightboxNext) lightboxNext.hidden = !hayMultiples;
+    }
+
+    function abrirLightbox(triggerEl) {
+      const contenedor = triggerEl.closest('[data-lightbox-group]');
+      const mapa = new Map();
+      if (contenedor) {
+        contenedor.querySelectorAll('[data-lightbox-src]').forEach((el) => {
+          const key = el.dataset.lightboxIndex || el.dataset.lightboxSrc;
+          if (!mapa.has(key)) {
+            mapa.set(key, {
+              src: el.dataset.lightboxSrc,
+              title: el.dataset.lightboxTitle || ''
+            });
+          }
+        });
+      }
+      grupoActual = [...mapa.values()];
+      const targetSrc = triggerEl.dataset.lightboxSrc;
+      const foundIdx = grupoActual.findIndex((x) => x.src === targetSrc);
+      mostrarFotoLightbox(foundIdx >= 0 ? foundIdx : 0);
+      lightboxModal.hidden = false;
+      document.body.style.overflow = 'hidden';
+    }
+
+    function cerrarLightbox() {
+      lightboxModal.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-lightbox-src]');
+      if (trigger) abrirLightbox(trigger);
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && document.activeElement?.matches('[data-lightbox-src]')) {
+        abrirLightbox(document.activeElement);
+        return;
+      }
+      if (lightboxModal.hidden) return;
+      if (e.key === 'Escape') cerrarLightbox();
+      if (e.key === 'ArrowLeft') mostrarFotoLightbox(indiceActual - 1);
+      if (e.key === 'ArrowRight') mostrarFotoLightbox(indiceActual + 1);
+    });
+
+    if (lightboxClose) lightboxClose.addEventListener('click', cerrarLightbox);
+    if (lightboxPrev) lightboxPrev.addEventListener('click', () => mostrarFotoLightbox(indiceActual - 1));
+    if (lightboxNext) lightboxNext.addEventListener('click', () => mostrarFotoLightbox(indiceActual + 1));
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) cerrarLightbox();
+    });
+  }
+
+  // ==========================================
+  // 7. FILTROS Y BÚSQUEDA EN CATÁLOGO
   // ==========================================
   const searchInput = document.getElementById('catalogSearchInput');
   const subcatButtons = document.querySelectorAll('.subcat-pill');
@@ -90,6 +326,7 @@
 
       if (coincideSub && coincideTexto) {
         card.hidden = false;
+        card.classList.add('is-visible');
         visibles++;
       } else {
         card.hidden = true;
@@ -113,7 +350,7 @@
     });
   });
 
-  // Botones "Agregar a cotización" en tarjetas de catálogo
+  // Botones "Agregar a cotización" con micro-animación
   document.querySelectorAll('.btn-add-quote').forEach((btn) => {
     btn.addEventListener('click', () => {
       const id = btn.dataset.id;
@@ -130,37 +367,80 @@
       } else {
         items.push({ id, nombre, categoria, renta, reposicion, imagen, cantidad: 1 });
       }
-      guardarCotizador(items);
+      guardarCotizador(items, true);
       mostrarToast(`Agregado a cotización: ${nombre}`);
+
+      const textoOriginal = btn.textContent;
+      btn.classList.add('is-added');
+      btn.textContent = '✓ Agregado';
+      setTimeout(() => {
+        btn.classList.remove('is-added');
+        btn.textContent = textoOriginal;
+      }, 950);
     });
   });
 
   // ==========================================
-  // 3. CARRUSEL EDITORIAL (CRISTALERÍA)
+  // 8. CARRUSEL EDITORIAL CON AUTO-PLAY (CRISTALERÍA)
   // ==========================================
+  const editorialCarousel = document.getElementById('editorialCarousel');
   const slides = document.querySelectorAll('.carousel-slide');
   const dots = document.querySelectorAll('.carousel-dot');
   const prevBtn = document.getElementById('carouselPrev');
   const nextBtn = document.getElementById('carouselNext');
+  const progressFill = document.getElementById('carouselProgressFill');
 
   if (slides.length > 0) {
     let idxActual = 0;
+    let autoTimer = null;
+    const msAuto = editorialCarousel ? Number(editorialCarousel.dataset.autoplay) || 5200 : 5200;
+
+    function reiniciarBarra() {
+      if (!progressFill) return;
+      progressFill.classList.remove('is-running');
+      void progressFill.offsetWidth;
+      progressFill.classList.add('is-running');
+    }
 
     function irASlide(nuevoIdx) {
       idxActual = (nuevoIdx + slides.length) % slides.length;
       slides.forEach((s, i) => s.classList.toggle('is-active', i === idxActual));
       dots.forEach((d, i) => d.classList.toggle('is-active', i === idxActual));
+      reiniciarBarra();
     }
 
-    if (prevBtn) prevBtn.addEventListener('click', () => irASlide(idxActual - 1));
-    if (nextBtn) nextBtn.addEventListener('click', () => irASlide(idxActual + 1));
+    function iniciarAuto() {
+      detenerAuto();
+      reiniciarBarra();
+      autoTimer = setInterval(() => irASlide(idxActual + 1), msAuto);
+    }
+
+    function detenerAuto() {
+      if (autoTimer) {
+        clearInterval(autoTimer);
+        autoTimer = null;
+      }
+      if (progressFill) progressFill.classList.remove('is-running');
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', () => { irASlide(idxActual - 1); iniciarAuto(); });
+    if (nextBtn) nextBtn.addEventListener('click', () => { irASlide(idxActual + 1); iniciarAuto(); });
     dots.forEach((d) => {
-      d.addEventListener('click', () => irASlide(Number(d.dataset.index || 0)));
+      d.addEventListener('click', () => {
+        irASlide(Number(d.dataset.index || 0));
+        iniciarAuto();
+      });
     });
+
+    if (editorialCarousel) {
+      editorialCarousel.addEventListener('mouseenter', detenerAuto);
+      editorialCarousel.addEventListener('mouseleave', iniciarAuto);
+    }
+    iniciarAuto();
   }
 
   // ==========================================
-  // 4. PÁGINA COTIZADOR (/cotizador)
+  // 9. PÁGINA COTIZADOR (/cotizador)
   // ==========================================
   const quoteList = document.getElementById('quoteList');
   const quoteEmpty = document.getElementById('quoteEmptyState');
@@ -310,7 +590,7 @@
   }
 
   // ==========================================
-  // 5. FORMULARIO DE CONTACTO (/contacto)
+  // 10. FORMULARIO DE CONTACTO (/contacto)
   // ==========================================
   const contactForm = document.getElementById('contactForm');
   const contactStatus = document.getElementById('contactStatus');

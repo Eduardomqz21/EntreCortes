@@ -5,7 +5,25 @@
   "hero": {
     "titulo": "LAS MEJORES EXPERIENCIAS SE VIVEN A LA PARRILLA.",
     "subtitulo": "ORGANIZACIÓN DE EVENTOS Y BANQUETES A LA PARRILLA.",
-    "imagen": "/img/heroes/hero-parrilla.jpg"
+    "imagen": "/img/heroes/hero-parrilla.jpg",
+    "slides": [
+      {
+        "imagen": "/img/heroes/hero-parrilla.jpg",
+        "alt": "Parrilla urbana al fuego vivo con cortes, chorizos y elotes"
+      },
+      {
+        "imagen": "/img/servicios/banner-servicios.jpg",
+        "alt": "Montaje elegante de mesa para eventos y catering"
+      },
+      {
+        "imagen": "/img/heroes/hero-sillas.png",
+        "alt": "Mobiliario de madera y sillas en jardín de eventos"
+      },
+      {
+        "imagen": "/img/servicios/banquete.jpg",
+        "alt": "Servicio de banquete y buffet formal"
+      }
+    ]
   },
   "catalogoTitulo": "DA CLICK EN UNA CATEGORÍA PARA VER EL CATÁLOGO",
   "catalogoSubtitulo": "- MOBILIARIO Y CRISTALERÍA PARA ESE EVENTO ESPECIAL -",
@@ -46,6 +64,18 @@
     {
       "titulo": "Ambientación para Celebraciones",
       "imagen": "/img/galeria/galeria-6.jpg"
+    },
+    {
+      "titulo": "Cristalería y Detalles en Mesa",
+      "imagen": "/img/heroes/hero-cristaleria.png"
+    },
+    {
+      "titulo": "Vajilla y Montaje de Autor",
+      "imagen": "/img/heroes/hero-platos.png"
+    },
+    {
+      "titulo": "Mantelería y Estilo para tu Evento",
+      "imagen": "/img/heroes/hero-manteleria.png"
     }
   ]
 }
