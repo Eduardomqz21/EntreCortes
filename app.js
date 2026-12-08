@@ -35,13 +35,15 @@ app.use(express.urlencoded({ extended: true, limit: '1mb' }));
 // ==========================================
 // ARCHIVOS ESTÁTICOS Y MOTOR DE VISTAS EJS
 // ==========================================
+const ASSET_VERSION = '20261208-3';
+
 app.use(
   express.static(path.join(__dirname, 'public'), {
     setHeaders: (res, filePath) => {
       if (filePath.match(/\.(png|jpg|jpeg|webp|svg|ico|mp4|webm)$/)) {
         res.setHeader('Cache-Control', 'public, max-age=604800');
       } else {
-        res.setHeader('Cache-Control', 'no-cache');
+        res.setHeader('Cache-Control', 'no-cache, must-revalidate');
       }
     }
   })
@@ -63,6 +65,7 @@ app.use((req, res, next) => {
 
   res.locals.sitio = { ...sitio, contacto };
   res.locals.rutaActual = req.path;
+  res.locals.assetVersion = ASSET_VERSION;
   res.locals.navLinks = [
     { texto: 'INICIO', href: '/' },
     { texto: 'SERVICIOS', href: '/servicios' },

@@ -31,7 +31,7 @@
               <video
                 class="auto-slide-media auto-slide-video <%= vIdx === 0 ? 'is-active' : '' %>"
                 src="<%= videoUrl %>"
-                poster="<%= sec.imagen %>"
+                <% if (vIdx === 0) { %>poster="<%= sec.imagen %>"<% } %>
                 muted
                 loop
                 playsinline
