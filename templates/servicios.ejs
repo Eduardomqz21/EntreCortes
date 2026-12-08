@@ -9,33 +9,58 @@
   </div>
 </section>
 
-<!-- BLOQUES ALTERNADOS 50/50 CON SLIDESHOW AUTOMÁTICO POR SERVICIO -->
+<!-- BLOQUES ALTERNADOS 50/50 CON SLIDESHOW AUTOMÁTICO DE VIDEOS O FOTOS -->
 <section class="services-splits">
   <% servicios.secciones.forEach((sec, index) => { 
        const waHref = `https://wa.me/${sitio.contacto.whatsappNumero}?text=${encodeURIComponent(sec.whatsappMensaje)}`;
        const invertido = index % 2 === 1;
-       const fotos = (sec.imagenes && sec.imagenes.length) ? sec.imagenes : [sec.imagen];
+       const tieneVideos = Array.isArray(sec.videos) && sec.videos.length > 0;
+       const medios = tieneVideos
+         ? sec.videos
+         : ((sec.imagenes && sec.imagenes.length) ? sec.imagenes : [sec.imagen]);
+       const intervaloMs = tieneVideos ? 6000 : 4200;
   %>
     <article class="service-split <%= invertido ? 'is-reversed' : '' %>" id="<%= sec.id %>">
-      <div class="service-media auto-slider reveal-<%= invertido ? 'right' : 'left' %>" data-slider-interval="4200">
+      <div
+        class="service-media auto-slider reveal-<%= invertido ? 'right' : 'left' %>"
+        data-slider-interval="<%= intervaloMs %>"
+      >
         <div class="auto-slider-track">
-          <% fotos.forEach((imgUrl, fIdx) => { %>
-            <img
-              src="<%= imgUrl %>"
-              alt="<%= sec.titulo %> — Foto <%= fIdx + 1 %>"
-              class="auto-slide-img <%= fIdx === 0 ? 'is-active' : '' %>"
-              loading="lazy"
-            />
-          <% }); %>
+          <% if (tieneVideos) { %>
+            <% medios.forEach((videoUrl, vIdx) => { %>
+              <video
+                class="auto-slide-media auto-slide-video <%= vIdx === 0 ? 'is-active' : '' %>"
+                src="<%= videoUrl %>"
+                poster="<%= sec.imagen %>"
+                muted
+                loop
+                playsinline
+                <%= vIdx === 0 ? 'autoplay' : '' %>
+                preload="<%= vIdx === 0 ? 'auto' : 'metadata' %>"
+                disablepictureinpicture
+                aria-hidden="true"
+              ></video>
+            <% }); %>
+          <% } else { %>
+            <% medios.forEach((imgUrl, fIdx) => { %>
+              <img
+                src="<%= imgUrl %>"
+                alt="<%= sec.titulo %> — Foto <%= fIdx + 1 %>"
+                class="auto-slide-media auto-slide-img <%= fIdx === 0 ? 'is-active' : '' %>"
+                loading="lazy"
+              />
+            <% }); %>
+          <% } %>
         </div>
-        <% if (fotos.length > 1) { %>
+
+        <% if (medios.length > 1) { %>
           <div class="auto-slider-dots">
-            <% fotos.forEach((_f, fIdx) => { %>
+            <% medios.forEach((_m, mIdx) => { %>
               <button
                 type="button"
-                class="auto-slider-dot <%= fIdx === 0 ? 'is-active' : '' %>"
-                data-slide-to="<%= fIdx %>"
-                aria-label="Ver foto <%= fIdx + 1 %> de <%= sec.titulo %>"
+                class="auto-slider-dot <%= mIdx === 0 ? 'is-active' : '' %>"
+                data-slide-to="<%= mIdx %>"
+                aria-label="Ver <%= tieneVideos ? 'video' : 'foto' %> <%= mIdx + 1 %> de <%= sec.titulo %>"
               ></button>
             <% }); %>
           </div>

@@ -38,7 +38,7 @@ app.use(express.urlencoded({ extended: true, limit: '1mb' }));
 app.use(
   express.static(path.join(__dirname, 'public'), {
     setHeaders: (res, filePath) => {
-      if (filePath.match(/\.(png|jpg|jpeg|webp|svg|ico)$/)) {
+      if (filePath.match(/\.(png|jpg|jpeg|webp|svg|ico|mp4|webm)$/)) {
         res.setHeader('Cache-Control', 'public, max-age=604800');
       } else {
         res.setHeader('Cache-Control', 'no-cache');

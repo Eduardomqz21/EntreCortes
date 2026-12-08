@@ -8,6 +8,11 @@
       "titulo": "PARRILLADAS",
       "descripcion": "Cortes selectos preparados al momento al calor de las brasas para que tus invitados vivan una experiencia inolvidable.",
       "imagen": "/img/servicios/parrilladas.jpg",
+      "videos": [
+        "/video/servicios/parrilladas-1.mp4",
+        "/video/servicios/parrilladas-2.mp4",
+        "/video/servicios/parrilladas-3.mp4"
+      ],
       "imagenes": [
         "/img/servicios/parrilladas.jpg",
         "/img/galeria/galeria-2.jpg",

@@ -146,26 +146,57 @@
   }
 
   // ==========================================
-  // 4. AUTO-SLIDERS DE FOTOS EN SERVICIOS
+  // 4. AUTO-SLIDERS DE FOTOS Y VIDEOS EN SERVICIOS
   // ==========================================
   document.querySelectorAll('.auto-slider').forEach((slider, sliderOffset) => {
-    const imgs = slider.querySelectorAll('.auto-slide-img');
+    const slidesMedia = slider.querySelectorAll('.auto-slide-media, .auto-slide-img, .auto-slide-video');
     const dots = slider.querySelectorAll('.auto-slider-dot');
-    if (imgs.length <= 1) return;
+    if (slidesMedia.length === 0) return;
+
+    function reproducirVideoSeguro(el) {
+      if (el.tagName !== 'VIDEO') return;
+      el.muted = true;
+      el.playsInline = true;
+      const p = el.play();
+      if (p && typeof p.catch === 'function') p.catch(() => {});
+    }
+
+    // Asegurar que el primer video arranque en silencio
+    reproducirVideoSeguro(slidesMedia[0]);
+    if (slidesMedia.length <= 1) return;
 
     const ms = Number(slider.dataset.sliderInterval) || 4200;
     let idx = 0;
     let timer = null;
 
     function mostrar(n) {
-      idx = (n + imgs.length) % imgs.length;
-      imgs.forEach((im, i) => {
-        im.classList.remove('is-active');
+      const anterior = slidesMedia[idx];
+      idx = (n + slidesMedia.length) % slidesMedia.length;
+      const actual = slidesMedia[idx];
+
+      slidesMedia.forEach((mediaEl, i) => {
+        mediaEl.classList.remove('is-active');
         if (i === idx) {
-          void im.offsetWidth;
-          im.classList.add('is-active');
+          if (mediaEl.tagName === 'VIDEO') {
+            if (mediaEl.readyState >= 1) {
+              try { mediaEl.currentTime = 0; } catch (_) {}
+            }
+            reproducirVideoSeguro(mediaEl);
+          }
+          void mediaEl.offsetWidth;
+          mediaEl.classList.add('is-active');
         }
       });
+
+      // Pausar video saliente una vez que termina la transición de opacidad (1s)
+      if (anterior && anterior !== actual && anterior.tagName === 'VIDEO') {
+        setTimeout(() => {
+          if (!anterior.classList.contains('is-active')) {
+            anterior.pause();
+          }
+        }, 1050);
+      }
+
       dots.forEach((d, i) => d.classList.toggle('is-active', i === idx));
     }
 

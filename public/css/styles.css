@@ -1912,7 +1912,9 @@ a {
   min-height: 440px;
 }
 
-.auto-slide-img {
+.auto-slide-media,
+.auto-slide-img,
+.auto-slide-video {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -1921,11 +1923,19 @@ a {
   opacity: 0;
   transform: scale(1.02);
   transition: opacity 1s ease-in-out;
+  will-change: opacity, transform;
 }
 
-.auto-slide-img.is-active {
+.auto-slide-video {
+  pointer-events: none;
+  user-select: none;
+}
+
+.auto-slide-media.is-active,
+.auto-slide-img.is-active,
+.auto-slide-video.is-active {
   opacity: 1;
-  animation: kenBurnsZoom 5.8s ease-out forwards;
+  animation: kenBurnsZoom 6.8s ease-out forwards;
 }
 
 .auto-slider-dots {
