@@ -1,0 +1,51 @@
+{
+  "marca": "Entre Cortes Parrilla Urbana",
+  "nombreCorto": "Entre Cortes Parrill",
+  "logo": "/img/marca/logo-entre-cortes.png",
+  "hero": {
+    "titulo": "LAS MEJORES EXPERIENCIAS SE VIVEN A LA PARRILLA.",
+    "subtitulo": "ORGANIZACIÓN DE EVENTOS Y BANQUETES A LA PARRILLA.",
+    "imagen": "/img/heroes/hero-parrilla.jpg"
+  },
+  "catalogoTitulo": "DA CLICK EN UNA CATEGORÍA PARA VER EL CATÁLOGO",
+  "catalogoSubtitulo": "- MOBILIARIO Y CRISTALERÍA PARA ESE EVENTO ESPECIAL -",
+  "contacto": {
+    "direccion": "Calle Cipreces 1780, 45180 Zapopan, Jalisco",
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=20.75040054321289,-103.37750244140625",
+    "email": "info@misitio.com",
+    "telefonoTexto": "+52 33 1845 1723",
+    "whatsappNumero": "523318451723"
+  },
+  "redes": {
+    "instagram": "https://www.instagram.com/entrecortesparrillaurbana",
+    "facebook": "https://www.facebook.com/entrecortesparrillaurbana?locale=es_LA",
+    "tiktok": "https://www.tiktok.com/@entrecortes"
+  },
+  "copyright": "Zapopan, Jalisco, México © 2026 Entre Cortes Parrilla Urbana Todos los derechos reservados",
+  "galeria": [
+    {
+      "titulo": "Parrilla Urbana en Vivo",
+      "imagen": "/img/galeria/galeria-1.jpg"
+    },
+    {
+      "titulo": "Montaje de Mesa para Eventos",
+      "imagen": "/img/galeria/galeria-2.jpg"
+    },
+    {
+      "titulo": "Servicio de Buffet y Banquete",
+      "imagen": "/img/galeria/galeria-3.jpg"
+    },
+    {
+      "titulo": "Mobiliario en Jardín",
+      "imagen": "/img/galeria/galeria-4.png"
+    },
+    {
+      "titulo": "Zona Lounge y Coctelería",
+      "imagen": "/img/galeria/galeria-5.jpg"
+    },
+    {
+      "titulo": "Ambientación para Celebraciones",
+      "imagen": "/img/galeria/galeria-6.jpg"
+    }
+  ]
+}

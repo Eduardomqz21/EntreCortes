@@ -1,0 +1,1456 @@
+{
+  "categorias": [
+    {
+      "slug": "cristaleria",
+      "wixAlias": "about-1",
+      "nombre": "CRISTALERÍA",
+      "tituloHero": "NUESTRA CRISTALERÍA",
+      "subtitulo": "",
+      "temaFondo": "blanco",
+      "imagenPortada": "/img/catalogo/portada-cristaleria.jpg",
+      "imagenHero": "/img/heroes/hero-cristaleria.png",
+      "subcategorias": [
+        "Vasos",
+        "Copas Clásicas",
+        "Copas de Vino y Color"
+      ],
+      "carrusel": [
+        {
+          "titulo": "Detalles que elevan tu mesa",
+          "texto": "En Entre Cortes Parrilla Urbana sabemos que los detalles marcan la diferencia. Por eso, ponemos a tu disposición una selección exclusiva de cristalería diseñada para realzar la elegancia y el sabor de cada bebida en tu evento."
+        },
+        {
+          "titulo": "La copa perfecta para cada momento",
+          "texto": "Elige entre nuestra amplia variedad de vasos y copas, pensados para todo tipo de bebidas y ocasiones. Calidad, diseño y buen gusto en cada servicio."
+        },
+        {
+          "titulo": "Encuentra la pieza ideal para tu ocasión",
+          "texto": "Nuestra cristalería combina estilo, resistencia y versatilidad. Desde copas sofisticadas hasta vasos rústicos, cada pieza ha sido elegida para que tu mesa luzca impecable y tus invitados disfruten una experiencia única."
+        }
+      ],
+      "productos": [
+        {
+          "id": "cristaleria-1",
+          "nombre": "Vaso High Ball",
+          "renta": 4.5,
+          "reposicion": 18,
+          "subcategoria": "Vasos",
+          "imagen": "/img/catalogo/cristaleria/01-vaso-high-ball.jpg"
+        },
+        {
+          "id": "cristaleria-2",
+          "nombre": "Vaso Rombos",
+          "renta": 9,
+          "reposicion": 35,
+          "subcategoria": "Vasos",
+          "imagen": "/img/catalogo/cristaleria/02-vaso-rombos.jpg"
+        },
+        {
+          "id": "cristaleria-3",
+          "nombre": "Vaso Old Fashioned Clásico",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Vasos",
+          "imagen": "/img/catalogo/cristaleria/03-vaso-old-fashioned-clasico.jpg"
+        },
+        {
+          "id": "cristaleria-4",
+          "nombre": "Vaso Caballito 2 oz",
+          "renta": 4,
+          "reposicion": 18,
+          "subcategoria": "Vasos",
+          "imagen": "/img/catalogo/cristaleria/04-vaso-caballito-2-oz.jpg"
+        },
+        {
+          "id": "cristaleria-5",
+          "nombre": "Copa Cañaquera",
+          "renta": 6,
+          "reposicion": 12,
+          "subcategoria": "Copas Clásicas",
+          "imagen": "/img/catalogo/cristaleria/05-copa-canaquera.jpg"
+        },
+        {
+          "id": "cristaleria-6",
+          "nombre": "Copa Libbey Cristal",
+          "renta": 10,
+          "reposicion": 160,
+          "subcategoria": "Copas Clásicas",
+          "imagen": "/img/catalogo/cristaleria/06-copa-libbey-cristal.png"
+        },
+        {
+          "id": "cristaleria-7",
+          "nombre": "Copa Martini Cristal",
+          "renta": 10,
+          "reposicion": 160,
+          "subcategoria": "Copas Clásicas",
+          "imagen": "/img/catalogo/cristaleria/07-copa-martini-cristal.png"
+        },
+        {
+          "id": "cristaleria-8",
+          "nombre": "Copa Flauta Cristal",
+          "renta": 10,
+          "reposicion": 160,
+          "subcategoria": "Copas Clásicas",
+          "imagen": "/img/catalogo/cristaleria/08-copa-flauta-cristal.png"
+        },
+        {
+          "id": "cristaleria-9",
+          "nombre": "Copa Jugo",
+          "renta": 10,
+          "reposicion": 45,
+          "subcategoria": "Copas Clásicas",
+          "imagen": "/img/catalogo/cristaleria/09-copa-jugo.png"
+        },
+        {
+          "id": "cristaleria-10",
+          "nombre": "Vaso Porto Caballito",
+          "renta": 8,
+          "reposicion": 25,
+          "subcategoria": "Vasos",
+          "imagen": "/img/catalogo/cristaleria/10-vaso-porto-caballito.png"
+        },
+        {
+          "id": "cristaleria-11",
+          "nombre": "Vaso Porto Old Fashion",
+          "renta": 10,
+          "reposicion": 100,
+          "subcategoria": "Vasos",
+          "imagen": "/img/catalogo/cristaleria/11-vaso-porto-old-fashion.png"
+        },
+        {
+          "id": "cristaleria-12",
+          "nombre": "Copa Luca Transparente Vino",
+          "renta": 15,
+          "reposicion": 85,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/12-copa-luca-transparente-vino.png"
+        },
+        {
+          "id": "cristaleria-13",
+          "nombre": "Copa Porto Cognac",
+          "renta": 8,
+          "reposicion": 25,
+          "subcategoria": "Copas Clásicas",
+          "imagen": "/img/catalogo/cristaleria/13-copa-porto-cognac.png"
+        },
+        {
+          "id": "cristaleria-14",
+          "nombre": "Vaso Porto High Ball",
+          "renta": 10,
+          "reposicion": 100,
+          "subcategoria": "Vasos",
+          "imagen": "/img/catalogo/cristaleria/14-vaso-porto-high-ball.png"
+        },
+        {
+          "id": "cristaleria-15",
+          "nombre": "Copa Luca Humo Vino",
+          "renta": 15,
+          "reposicion": 85,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/15-copa-luca-humo-vino.png"
+        },
+        {
+          "id": "cristaleria-16",
+          "nombre": "Copa Alicia Transparente Vino",
+          "renta": 20,
+          "reposicion": 85,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/16-copa-alicia-transparente-vino.png"
+        },
+        {
+          "id": "cristaleria-17",
+          "nombre": "Copa Alicia Verde Olivo Vino",
+          "renta": 20,
+          "reposicion": 85,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/17-copa-alicia-verde-olivo-vino.png"
+        },
+        {
+          "id": "cristaleria-18",
+          "nombre": "Copa Alicia Ocre Vino",
+          "renta": 20,
+          "reposicion": 85,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/18-copa-alicia-ocre-vino.png"
+        },
+        {
+          "id": "cristaleria-19",
+          "nombre": "Copa Porto Azul",
+          "renta": 17,
+          "reposicion": 120,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/19-copa-porto-azul.png"
+        },
+        {
+          "id": "cristaleria-20",
+          "nombre": "Copa Porto Gin Tonic Transparente",
+          "renta": 16,
+          "reposicion": 100,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/20-copa-porto-gin-tonic-transparente.png"
+        },
+        {
+          "id": "cristaleria-21",
+          "nombre": "Copa Globo Transparente",
+          "renta": 8,
+          "reposicion": 65,
+          "subcategoria": "Copas Clásicas",
+          "imagen": "/img/catalogo/cristaleria/21-copa-globo-transparente.png"
+        },
+        {
+          "id": "cristaleria-22",
+          "nombre": "Copa Luca Ámbar Vino",
+          "renta": 15,
+          "reposicion": 85,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/22-copa-luca-ambar-vino.png"
+        },
+        {
+          "id": "cristaleria-23",
+          "nombre": "Copa Alicia Rosa Vino",
+          "renta": 20,
+          "reposicion": 85,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/23-copa-alicia-rosa-vino.png"
+        },
+        {
+          "id": "cristaleria-24",
+          "nombre": "Copa Porto Ámbar",
+          "renta": 17,
+          "reposicion": 120,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/24-copa-porto-ambar.png"
+        },
+        {
+          "id": "cristaleria-25",
+          "nombre": "Copa Porto Rosa",
+          "renta": 17,
+          "reposicion": 120,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/25-copa-porto-rosa.png"
+        },
+        {
+          "id": "cristaleria-26",
+          "nombre": "Copa Porto Gold",
+          "renta": 17,
+          "reposicion": 120,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/26-copa-porto-gold.png"
+        },
+        {
+          "id": "cristaleria-27",
+          "nombre": "Copa Rombos Verde Olivo",
+          "renta": 15,
+          "reposicion": 100,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/27-copa-rombos-verde-olivo.png"
+        },
+        {
+          "id": "cristaleria-28",
+          "nombre": "Copa Porto Verde Olivo",
+          "renta": 17,
+          "reposicion": 120,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/28-copa-porto-verde-olivo.png"
+        },
+        {
+          "id": "cristaleria-29",
+          "nombre": "Copa Rombos Humo",
+          "renta": 17,
+          "reposicion": 120,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/29-copa-rombos-humo.png"
+        },
+        {
+          "id": "cristaleria-30",
+          "nombre": "Copa Rombos Roja",
+          "renta": 15,
+          "reposicion": 100,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/30-copa-rombos-roja.png"
+        },
+        {
+          "id": "cristaleria-31",
+          "nombre": "Copa Porto Transparente",
+          "renta": 17,
+          "reposicion": 120,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/31-copa-porto-transparente.png"
+        },
+        {
+          "id": "cristaleria-32",
+          "nombre": "Copa Rombos Transparente",
+          "renta": 15,
+          "reposicion": 100,
+          "subcategoria": "Copas de Vino y Color",
+          "imagen": "/img/catalogo/cristaleria/32-copa-rombos-transparente.png"
+        }
+      ]
+    },
+    {
+      "slug": "platos",
+      "wixAlias": "services-8",
+      "nombre": "PLATO",
+      "tituloHero": "SELECCIÓN DE PLATOS",
+      "subtitulo": "TE AYUDAMOS A SELECCIONAR LA MEJOR OPCIÓN PARA TU EVENTO",
+      "temaFondo": "blanco",
+      "imagenPortada": "/img/catalogo/portada-platos.png",
+      "imagenHero": "/img/heroes/hero-platos.png",
+      "subcategorias": [
+        "Blanco Liso",
+        "Blanco Puntos",
+        "Línea Negra",
+        "Elemental Mate"
+      ],
+      "productos": [
+        {
+          "id": "platos-1",
+          "nombre": "PLATO TRINCHE REDONDO BLANCO LISO 26CM",
+          "renta": 5,
+          "reposicion": 75,
+          "subcategoria": "Blanco Liso",
+          "imagen": "/img/catalogo/platos/01-plato-trinche-redondo-blanco-liso-26cm.png"
+        },
+        {
+          "id": "platos-2",
+          "nombre": "PLATO POSTRE LISO BLANCO 20CM",
+          "renta": 5,
+          "reposicion": 75,
+          "subcategoria": "Blanco Liso",
+          "imagen": "/img/catalogo/platos/02-plato-postre-liso-blanco-20cm.png"
+        },
+        {
+          "id": "platos-3",
+          "nombre": "PLATO CAFETERO REDONDO BLANCO LISO 15CM",
+          "renta": 5,
+          "reposicion": 60,
+          "subcategoria": "Blanco Liso",
+          "imagen": "/img/catalogo/platos/03-plato-cafetero-redondo-blanco-liso-15cm.png"
+        },
+        {
+          "id": "platos-4",
+          "nombre": "PLATO SOPERO REDONDO BLANCO LISO 22CM",
+          "renta": 5,
+          "reposicion": 75,
+          "subcategoria": "Blanco Liso",
+          "imagen": "/img/catalogo/platos/04-plato-sopero-redondo-blanco-liso-22cm.png"
+        },
+        {
+          "id": "platos-5",
+          "nombre": "PLATO TRINCHE REDONDO BLANCO PUNTOS 28CM",
+          "renta": 6,
+          "reposicion": 75,
+          "subcategoria": "Blanco Puntos",
+          "imagen": "/img/catalogo/platos/05-plato-trinche-redondo-blanco-puntos-28cm.png"
+        },
+        {
+          "id": "platos-6",
+          "nombre": "PLATO POSTRE REDONDO BLANCO PUNTOS 20CM",
+          "renta": 6,
+          "reposicion": 75,
+          "subcategoria": "Blanco Puntos",
+          "imagen": "/img/catalogo/platos/06-plato-postre-redondo-blanco-puntos-20cm.png"
+        },
+        {
+          "id": "platos-7",
+          "nombre": "PLATO SOPERO REDONDO BLANCO PUNTOS 22CM",
+          "renta": 6,
+          "reposicion": 75,
+          "subcategoria": "Blanco Puntos",
+          "imagen": "/img/catalogo/platos/07-plato-sopero-redondo-blanco-puntos-22cm.png"
+        },
+        {
+          "id": "platos-8",
+          "nombre": "PLATO TRINCHE REDONDO NEGRO MATTE 28CM",
+          "renta": 15,
+          "reposicion": 150,
+          "subcategoria": "Línea Negra",
+          "imagen": "/img/catalogo/platos/08-plato-trinche-redondo-negro-matte-28cm.png"
+        },
+        {
+          "id": "platos-9",
+          "nombre": "PLATO POSTRE REDONDO NEGRO MATTE 22CM",
+          "renta": 15,
+          "reposicion": 150,
+          "subcategoria": "Línea Negra",
+          "imagen": "/img/catalogo/platos/09-plato-postre-redondo-negro-matte-22cm.png"
+        },
+        {
+          "id": "platos-10",
+          "nombre": "PLATO TRINCHE NEGRO",
+          "renta": 15,
+          "reposicion": 130,
+          "subcategoria": "Línea Negra",
+          "imagen": "/img/catalogo/platos/10-plato-trinche-negro.jpg"
+        },
+        {
+          "id": "platos-11",
+          "nombre": "PLATO TRINCHE VERDE MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/11-plato-trinche-verde-mate-elemental.png"
+        },
+        {
+          "id": "platos-12",
+          "nombre": "PLATO TRINCHE CREMA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/12-plato-trinche-crema-mate-elemental.jpg"
+        },
+        {
+          "id": "platos-13",
+          "nombre": "PLATO TRINCHE TERRACOTA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/13-plato-trinche-terracota-mate-elemental.png"
+        },
+        {
+          "id": "platos-14",
+          "nombre": "PLATO TRINCHE MOSTAZA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/14-plato-trinche-mostaza-mate-elemental.png"
+        },
+        {
+          "id": "platos-15",
+          "nombre": "PLATO BOWL VERDE MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/15-plato-bowl-verde-mate-elemental.jpg"
+        },
+        {
+          "id": "platos-16",
+          "nombre": "PLATO BOWL CREMA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/16-plato-bowl-crema-mate-elemental.jpg"
+        },
+        {
+          "id": "platos-17",
+          "nombre": "PLATO BOWL TERRACOTA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/17-plato-bowl-terracota-mate-elemental.png"
+        },
+        {
+          "id": "platos-18",
+          "nombre": "PLATO BOWL MOSTAZA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/18-plato-bowl-mostaza-mate-elemental.png"
+        },
+        {
+          "id": "platos-19",
+          "nombre": "PLATO ENSALADA VERDE MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/19-plato-ensalada-verde-mate-elemental.png"
+        },
+        {
+          "id": "platos-20",
+          "nombre": "PLATO ENSALADA CREMA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/20-plato-ensalada-crema-mate-elemental.png"
+        },
+        {
+          "id": "platos-21",
+          "nombre": "PLATO ENSALADA TERRACOTA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/21-plato-ensalada-terracota-mate-elemental.png"
+        },
+        {
+          "id": "platos-22",
+          "nombre": "PLATO ENSALADA MOSTAZA MATE ELEMENTAL",
+          "renta": 18,
+          "reposicion": 220,
+          "subcategoria": "Elemental Mate",
+          "imagen": "/img/catalogo/platos/22-plato-ensalada-mostaza-mate-elemental.png"
+        }
+      ]
+    },
+    {
+      "slug": "sillas",
+      "wixAlias": "services-9-1",
+      "nombre": "SILLAS",
+      "tituloHero": "NUESTRAS SILLAS",
+      "subtitulo": "",
+      "temaFondo": "blanco",
+      "imagenPortada": "/img/catalogo/portada-sillas.jpg",
+      "imagenHero": "/img/heroes/hero-sillas.png",
+      "subcategorias": [],
+      "productos": [
+        {
+          "id": "sillas-1",
+          "nombre": "SILLA VERONA",
+          "renta": 150,
+          "reposicion": 1200,
+          "imagen": "/img/catalogo/sillas/01-silla-verona.png"
+        },
+        {
+          "id": "sillas-2",
+          "nombre": "SILLA FLORENCIA NEGRA",
+          "renta": 95,
+          "reposicion": 1100,
+          "imagen": "/img/catalogo/sillas/02-silla-florencia-negra.png"
+        },
+        {
+          "id": "sillas-3",
+          "nombre": "SILLA FLORENCIA ROSA",
+          "renta": 95,
+          "reposicion": 1100,
+          "imagen": "/img/catalogo/sillas/03-silla-florencia-rosa.jpg"
+        },
+        {
+          "id": "sillas-4",
+          "nombre": "SILLA FLORENCIA BEIGE",
+          "renta": 95,
+          "reposicion": 1100,
+          "imagen": "/img/catalogo/sillas/04-silla-florencia-beige.jpg"
+        },
+        {
+          "id": "sillas-5",
+          "nombre": "SILLA ENEA",
+          "renta": 75,
+          "reposicion": 1300,
+          "imagen": "/img/catalogo/sillas/05-silla-enea.png"
+        },
+        {
+          "id": "sillas-6",
+          "nombre": "SILLA FLORENCIA ARENA",
+          "renta": 95,
+          "reposicion": 1100,
+          "imagen": "/img/catalogo/sillas/06-silla-florencia-arena.png"
+        },
+        {
+          "id": "sillas-7",
+          "nombre": "SILLA GOTH DINNING IVORY",
+          "renta": 55,
+          "reposicion": 900,
+          "imagen": "/img/catalogo/sillas/07-silla-goth-dinning-ivory.png"
+        },
+        {
+          "id": "sillas-8",
+          "nombre": "SILLA FLORENCIA TEJIDA / IVORY",
+          "renta": 85,
+          "reposicion": 1000,
+          "imagen": "/img/catalogo/sillas/08-silla-florencia-tejida-ivory.jpg"
+        },
+        {
+          "id": "sillas-9",
+          "nombre": "SILLA GOTH DINNING ARENA",
+          "renta": 55,
+          "reposicion": 900,
+          "imagen": "/img/catalogo/sillas/09-silla-goth-dinning-arena.png"
+        },
+        {
+          "id": "sillas-10",
+          "nombre": "SILLA GOTH DINNING NEGRA",
+          "renta": 55,
+          "reposicion": 900,
+          "imagen": "/img/catalogo/sillas/10-silla-goth-dinning-negra.png"
+        },
+        {
+          "id": "sillas-11",
+          "nombre": "SILLA GOTH DINNING ROSA",
+          "renta": 55,
+          "reposicion": 900,
+          "imagen": "/img/catalogo/sillas/11-silla-goth-dinning-rosa.png"
+        },
+        {
+          "id": "sillas-12",
+          "nombre": "SILLA GOTH DINNING AZUL",
+          "renta": 55,
+          "reposicion": 900,
+          "imagen": "/img/catalogo/sillas/12-silla-goth-dinning-azul.png"
+        },
+        {
+          "id": "sillas-13",
+          "nombre": "SILLA GOTH DINNING VERDE",
+          "renta": 55,
+          "reposicion": 900,
+          "imagen": "/img/catalogo/sillas/13-silla-goth-dinning-verde.png"
+        },
+        {
+          "id": "sillas-14",
+          "nombre": "SILLA VERSALLES BLANCA",
+          "renta": 27,
+          "reposicion": 600,
+          "imagen": "/img/catalogo/sillas/14-silla-versalles-blanca.jpg"
+        },
+        {
+          "id": "sillas-15",
+          "nombre": "SILLA CROSS BACK COJÍN BLANCO",
+          "renta": 50,
+          "reposicion": 700,
+          "imagen": "/img/catalogo/sillas/15-silla-cross-back-cojin-blanco.jpg"
+        },
+        {
+          "id": "sillas-16",
+          "nombre": "SILLA TIFFANY BLANCA",
+          "renta": 27,
+          "reposicion": 600,
+          "imagen": "/img/catalogo/sillas/16-silla-tiffany-blanca.jpg"
+        },
+        {
+          "id": "sillas-17",
+          "nombre": "SILLA CROSS BACK COJÍN NEGRO",
+          "renta": 50,
+          "reposicion": 700,
+          "imagen": "/img/catalogo/sillas/17-silla-cross-back-cojin-negro.jpg"
+        },
+        {
+          "id": "sillas-18",
+          "nombre": "SILLA TIFFANY NEGRA",
+          "renta": 27,
+          "reposicion": 600,
+          "imagen": "/img/catalogo/sillas/18-silla-tiffany-negra.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "mesas",
+      "wixAlias": "services-9",
+      "nombre": "MESAS",
+      "tituloHero": "NUESTRAS MESAS",
+      "subtitulo": "",
+      "temaFondo": "blanco",
+      "imagenPortada": "/img/catalogo/portada-mesas.jpg",
+      "imagenHero": "/img/heroes/hero-mesas.png",
+      "subcategorias": [],
+      "productos": [
+        {
+          "id": "mesas-1",
+          "nombre": "Mesa Cuadrada Madera",
+          "renta": 500,
+          "reposicion": 3200,
+          "medida": "1.55 x 1.55 m",
+          "imagen": "/img/catalogo/mesas/01-mesa-cuadrada-madera.jpg"
+        },
+        {
+          "id": "mesas-2",
+          "nombre": "Mesa Tablón Perimetral",
+          "renta": 95,
+          "reposicion": 1100,
+          "medida": "2.40 x 0.70 m",
+          "imagen": "/img/catalogo/mesas/02-mesa-tablon-perimetral.jpg"
+        },
+        {
+          "id": "mesas-3",
+          "nombre": "Mesa Rectangular Para Mantel",
+          "renta": 350,
+          "reposicion": 2800,
+          "medida": "2.40 x 1.20 m",
+          "imagen": "/img/catalogo/mesas/03-mesa-rectangular-para-mantel.jpg"
+        },
+        {
+          "id": "mesas-4",
+          "nombre": "Mesa Cuadrada Para Mantel",
+          "renta": 120,
+          "reposicion": 2700,
+          "medida": "1.50 x 1.50 m",
+          "imagen": "/img/catalogo/mesas/04-mesa-cuadrada-para-mantel.jpg"
+        },
+        {
+          "id": "mesas-5",
+          "nombre": "Mesa Curva Para Mantel",
+          "renta": 350,
+          "reposicion": 2800,
+          "medida": "2.40 x 0.90 m",
+          "imagen": "/img/catalogo/mesas/05-mesa-curva-para-mantel.jpg"
+        },
+        {
+          "id": "mesas-6",
+          "nombre": "Mesa Dona Perimetral",
+          "renta": 1000,
+          "reposicion": 2800,
+          "reposicionNota": "c/módulo",
+          "imagen": "/img/catalogo/mesas/06-mesa-dona-perimetral.jpg"
+        },
+        {
+          "id": "mesas-7",
+          "nombre": "Mesa Redonda Para Mantel",
+          "renta": 100,
+          "reposicion": 2300,
+          "medida": "1.50 m Diámetro",
+          "imagen": "/img/catalogo/mesas/07-mesa-redonda-para-mantel.jpg"
+        },
+        {
+          "id": "mesas-8",
+          "nombre": "Mesa Redonda Madera",
+          "renta": 550,
+          "reposicion": 2900,
+          "medida": "1.50 m Diámetro",
+          "imagen": "/img/catalogo/mesas/08-mesa-redonda-madera.jpg"
+        },
+        {
+          "id": "mesas-9",
+          "nombre": "Mesa Vintage",
+          "renta": 500,
+          "reposicion": 3200,
+          "medida": "2.40 x 1.00 m",
+          "imagen": "/img/catalogo/mesas/09-mesa-vintage.png"
+        },
+        {
+          "id": "mesas-10",
+          "nombre": "Mesa Redonda de Cristal",
+          "renta": 950,
+          "reposicion": 3800,
+          "medida": "1.65 m Diámetro",
+          "imagen": "/img/catalogo/mesas/10-mesa-redonda-de-cristal.jpg"
+        }
+      ]
+    },
+    {
+      "slug": "manteleria",
+      "wixAlias": "about-1-1",
+      "nombre": "MANTELERÍA",
+      "tituloHero": "NUESTRA MANTELERÍA",
+      "subtitulo": "",
+      "temaFondo": "blanco",
+      "imagenPortada": "/img/catalogo/portada-manteleria.jpg",
+      "imagenHero": "/img/heroes/hero-manteleria.png",
+      "subcategorias": [
+        "Servilletas",
+        "Manteles",
+        "Caminos"
+      ],
+      "productos": [
+        {
+          "id": "manteleria-1",
+          "nombre": "SERVILLETA AMARILLA TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/01-servilleta-amarilla-tergal.jpg"
+        },
+        {
+          "id": "manteleria-2",
+          "nombre": "SERVILLETA ARENA TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/02-servilleta-arena-tergal.jpg"
+        },
+        {
+          "id": "manteleria-3",
+          "nombre": "SERVILLETA AZUL CIELO TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/03-servilleta-azul-cielo-tergal.jpg"
+        },
+        {
+          "id": "manteleria-4",
+          "nombre": "SERVILLETA AZUL REY TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/04-servilleta-azul-rey-tergal.jpg"
+        },
+        {
+          "id": "manteleria-5",
+          "nombre": "SERVILLETA BLANCA TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/05-servilleta-blanca-tergal.jpg"
+        },
+        {
+          "id": "manteleria-6",
+          "nombre": "SERVILLETA GRIS TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/06-servilleta-gris-tergal.jpg"
+        },
+        {
+          "id": "manteleria-7",
+          "nombre": "SERVILLETA LILA TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/07-servilleta-lila-tergal.jpg"
+        },
+        {
+          "id": "manteleria-8",
+          "nombre": "SERVILLETA MENTA TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/08-servilleta-menta-tergal.jpg"
+        },
+        {
+          "id": "manteleria-9",
+          "nombre": "SERVILLETA NEGRA TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/09-servilleta-negra-tergal.jpg"
+        },
+        {
+          "id": "manteleria-10",
+          "nombre": "SERVILLETA ROJA TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/10-servilleta-roja-tergal.jpg"
+        },
+        {
+          "id": "manteleria-11",
+          "nombre": "SERVILLETA ROSA PASTEL TERGAL",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/11-servilleta-rosa-pastel-tergal.jpg"
+        },
+        {
+          "id": "manteleria-12",
+          "nombre": "SERVILLETA AZUL CIELO LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/12-servilleta-azul-cielo-lino.jpg"
+        },
+        {
+          "id": "manteleria-13",
+          "nombre": "SERVILLETA GRIS LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/13-servilleta-gris-lino.jpg"
+        },
+        {
+          "id": "manteleria-14",
+          "nombre": "SERVILLETA IVORY LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/14-servilleta-ivory-lino.jpg"
+        },
+        {
+          "id": "manteleria-15",
+          "nombre": "SERVILLETA NEGRA LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/15-servilleta-negra-lino.jpg"
+        },
+        {
+          "id": "manteleria-16",
+          "nombre": "SERVILLETA OCRE LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/16-servilleta-ocre-lino.jpg"
+        },
+        {
+          "id": "manteleria-17",
+          "nombre": "SERVILLETA PALO DE ROSA LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/17-servilleta-palo-de-rosa-lino.jpg"
+        },
+        {
+          "id": "manteleria-18",
+          "nombre": "SERVILLETA ROSA FRESA LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/18-servilleta-rosa-fresa-lino.jpg"
+        },
+        {
+          "id": "manteleria-19",
+          "nombre": "SERVILLETA VERDE OLIVO LINO",
+          "renta": 8,
+          "reposicion": 55,
+          "subcategoria": "Servilletas",
+          "imagen": "/img/catalogo/manteleria/19-servilleta-verde-olivo-lino.jpg"
+        },
+        {
+          "id": "manteleria-20",
+          "nombre": "MANTEL IVORY 1.80 REDONDO LINO",
+          "renta": 280,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/20-mantel-ivory-1-80-redondo-lino.png"
+        },
+        {
+          "id": "manteleria-21",
+          "nombre": "MANTEL BEIGE 1.80 REDONDO LINO",
+          "renta": 280,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/21-mantel-beige-1-80-redondo-lino.png"
+        },
+        {
+          "id": "manteleria-22",
+          "nombre": "MANTEL NEGRO 1.80 REDONDO LINO",
+          "renta": 280,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/22-mantel-negro-1-80-redondo-lino.png"
+        },
+        {
+          "id": "manteleria-23",
+          "nombre": "MANTEL IVORY REDONDO 1.50 LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/23-mantel-ivory-redondo-1-50-lino.png"
+        },
+        {
+          "id": "manteleria-24",
+          "nombre": "MANTEL NEGRO REDONDO 1.50 LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/24-mantel-negro-redondo-1-50-lino.png"
+        },
+        {
+          "id": "manteleria-25",
+          "nombre": "MANTEL ARENA REDONDO 1.50 LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/25-mantel-arena-redondo-1-50-lino.png"
+        },
+        {
+          "id": "manteleria-26",
+          "nombre": "MANTEL ROSA PASTEL REDONDO 1.50 LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/26-mantel-rosa-pastel-redondo-1-50-lino.png"
+        },
+        {
+          "id": "manteleria-27",
+          "nombre": "MANTEL VERDE OLIVO REDONDO 1.50 LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/27-mantel-verde-olivo-redondo-1-50-lino.png"
+        },
+        {
+          "id": "manteleria-28",
+          "nombre": "MANTEL ARENA CUADRADO LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/28-mantel-arena-cuadrado-lino.png"
+        },
+        {
+          "id": "manteleria-29",
+          "nombre": "MANTEL IVORY CUADRADO LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/29-mantel-ivory-cuadrado-lino.png"
+        },
+        {
+          "id": "manteleria-30",
+          "nombre": "MANTEL NEGRO CUADRADO LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/30-mantel-negro-cuadrado-lino.png"
+        },
+        {
+          "id": "manteleria-31",
+          "nombre": "MANTEL GRIS CUADRADO LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/31-mantel-gris-cuadrado-lino.png"
+        },
+        {
+          "id": "manteleria-32",
+          "nombre": "MANTEL ROSA PASTEL CUADRADO LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/32-mantel-rosa-pastel-cuadrado-lino.png"
+        },
+        {
+          "id": "manteleria-33",
+          "nombre": "MANTEL VERDE OLIVO CUADRADO LINO",
+          "renta": 165,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/33-mantel-verde-olivo-cuadrado-lino.png"
+        },
+        {
+          "id": "manteleria-34",
+          "nombre": "MANTEL IVORY CUADRADO TERGAL",
+          "renta": 120,
+          "reposicion": 250,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/34-mantel-ivory-cuadrado-tergal.png"
+        },
+        {
+          "id": "manteleria-35",
+          "nombre": "MANTEL AZUL CIELO CUADRADO TERGAL",
+          "renta": 120,
+          "reposicion": 250,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/35-mantel-azul-cielo-cuadrado-tergal.png"
+        },
+        {
+          "id": "manteleria-36",
+          "nombre": "MANTEL IVORY RECTANGULAR LINO",
+          "renta": 260,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/36-mantel-ivory-rectangular-lino.png"
+        },
+        {
+          "id": "manteleria-37",
+          "nombre": "MANTEL BLANCO CUADRADO TERGAL",
+          "renta": 120,
+          "reposicion": 250,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/37-mantel-blanco-cuadrado-tergal.png"
+        },
+        {
+          "id": "manteleria-38",
+          "nombre": "MANTEL ARENA CUADRADO TERGAL",
+          "renta": 120,
+          "reposicion": 250,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/38-mantel-arena-cuadrado-tergal.png"
+        },
+        {
+          "id": "manteleria-39",
+          "nombre": "MANTEL BEIGE RECTANGULAR LINO",
+          "renta": 260,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/39-mantel-beige-rectangular-lino.png"
+        },
+        {
+          "id": "manteleria-40",
+          "nombre": "MANTEL NEGRO RECTANGULAR LINO",
+          "renta": 260,
+          "reposicion": 750,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/40-mantel-negro-rectangular-lino.jpg"
+        },
+        {
+          "id": "manteleria-41",
+          "nombre": "MANTEL IVORY CURVO LINO",
+          "renta": 210,
+          "reposicion": 850,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/41-mantel-ivory-curvo-lino.jpg"
+        },
+        {
+          "id": "manteleria-42",
+          "nombre": "MANTEL BEIGE CURVO LINO",
+          "renta": 210,
+          "reposicion": 850,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/42-mantel-beige-curvo-lino.jpg"
+        },
+        {
+          "id": "manteleria-43",
+          "nombre": "MANTEL NEGRO CURVO LINO",
+          "renta": 210,
+          "reposicion": 850,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/43-mantel-negro-curvo-lino.jpg"
+        },
+        {
+          "id": "manteleria-44",
+          "nombre": "MANTEL BLANCO TABLÓN TERGAL",
+          "renta": 80,
+          "reposicion": 250,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/44-mantel-blanco-tablon-tergal.jpg"
+        },
+        {
+          "id": "manteleria-45",
+          "nombre": "MANTEL NEGRO TABLÓN TERGAL",
+          "renta": 80,
+          "reposicion": 250,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/45-mantel-negro-tablon-tergal.jpg"
+        },
+        {
+          "id": "manteleria-46",
+          "nombre": "MANTEL AZUL MARINO TABLÓN TERGAL",
+          "renta": 80,
+          "reposicion": 250,
+          "subcategoria": "Manteles",
+          "imagen": "/img/catalogo/manteleria/46-mantel-azul-marino-tablon-tergal.jpg"
+        },
+        {
+          "id": "manteleria-47",
+          "nombre": "CAMINO ARENA LINO",
+          "renta": 60,
+          "reposicion": 250,
+          "subcategoria": "Caminos",
+          "imagen": "/img/catalogo/manteleria/47-camino-arena-lino.png"
+        },
+        {
+          "id": "manteleria-48",
+          "nombre": "CAMINO GRIS LINO",
+          "renta": 60,
+          "reposicion": 250,
+          "subcategoria": "Caminos",
+          "imagen": "/img/catalogo/manteleria/48-camino-gris-lino.png"
+        },
+        {
+          "id": "manteleria-49",
+          "nombre": "CAMINO VERDE OLIVO LINO",
+          "renta": 60,
+          "reposicion": 250,
+          "subcategoria": "Caminos",
+          "imagen": "/img/catalogo/manteleria/49-camino-verde-olivo-lino.png"
+        },
+        {
+          "id": "manteleria-50",
+          "nombre": "CAMINO ARENA TIPO YUTE LINO",
+          "renta": 60,
+          "reposicion": 250,
+          "subcategoria": "Caminos",
+          "imagen": "/img/catalogo/manteleria/50-camino-arena-tipo-yute-lino.png"
+        },
+        {
+          "id": "manteleria-51",
+          "nombre": "CAMINO ROSA PASTEL LINO",
+          "renta": 60,
+          "reposicion": 250,
+          "subcategoria": "Caminos",
+          "imagen": "/img/catalogo/manteleria/51-camino-rosa-pastel-lino.png"
+        }
+      ]
+    },
+    {
+      "slug": "lounge",
+      "wixAlias": "services-8-1",
+      "nombre": "LOUNGE",
+      "tituloHero": "CATÁLOGO LOUNGE",
+      "subtitulo": "",
+      "temaFondo": "rosa",
+      "imagenPortada": "/img/catalogo/portada-lounge.png",
+      "imagenHero": "/img/heroes/hero-lounge.png",
+      "subcategorias": [],
+      "productos": [
+        {
+          "id": "lounge-1",
+          "nombre": "PERIQUERA HERRERÍA BLANCA TIPO MÁRMOL 1.80 X 0.80",
+          "renta": 600,
+          "reposicion": 3500,
+          "imagen": "/img/catalogo/lounge/01-periquera-herreria-blanca-tipo-marmol-1-80-x-0-8.png"
+        },
+        {
+          "id": "lounge-2",
+          "nombre": "PERIQUERA HERRERÍA NEGRA TIPO MÁRMOL 1.80 X 0.80",
+          "renta": 600,
+          "reposicion": 3500,
+          "imagen": "/img/catalogo/lounge/02-periquera-herreria-negra-tipo-marmol-1-80-x-0-80.png"
+        },
+        {
+          "id": "lounge-3",
+          "nombre": "PERIQUERA CRISTAL CROMADA",
+          "renta": 190,
+          "reposicion": 3500,
+          "imagen": "/img/catalogo/lounge/03-periquera-cristal-cromada.png"
+        },
+        {
+          "id": "lounge-4",
+          "nombre": "BANCOS PERIQUEROS CROMADOS",
+          "renta": 65,
+          "reposicion": 1500,
+          "imagen": "/img/catalogo/lounge/04-bancos-periqueros-cromados.png"
+        },
+        {
+          "id": "lounge-5",
+          "nombre": "SILLÓN DE NOVIOS ARENA",
+          "renta": 400,
+          "reposicion": 3500,
+          "imagen": "/img/catalogo/lounge/05-sillon-de-novios-arena.png"
+        },
+        {
+          "id": "lounge-6",
+          "nombre": "SILLÓN DE NOVIOS BLANCO",
+          "renta": 400,
+          "reposicion": 3500,
+          "imagen": "/img/catalogo/lounge/06-sillon-de-novios-blanco.jpg"
+        },
+        {
+          "id": "lounge-7",
+          "nombre": "BANCO GOTH DINNING IVORY",
+          "renta": 75,
+          "reposicion": 1500,
+          "imagen": "/img/catalogo/lounge/07-banco-goth-dinning-ivory.png"
+        },
+        {
+          "id": "lounge-8",
+          "nombre": "BANCO GOTH DINNING ARENA",
+          "renta": 75,
+          "reposicion": 1500,
+          "imagen": "/img/catalogo/lounge/08-banco-goth-dinning-arena.png"
+        },
+        {
+          "id": "lounge-9",
+          "nombre": "BANCO GOTH DINNING NEGRO",
+          "renta": 75,
+          "reposicion": 1500,
+          "imagen": "/img/catalogo/lounge/09-banco-goth-dinning-negro.png"
+        },
+        {
+          "id": "lounge-10",
+          "nombre": "BANCO GOTH DINNING ROSA",
+          "renta": 75,
+          "reposicion": 1500,
+          "imagen": "/img/catalogo/lounge/10-banco-goth-dinning-rosa.png"
+        },
+        {
+          "id": "lounge-11",
+          "nombre": "BANCO GOTH DINNING AZUL",
+          "renta": 75,
+          "reposicion": 1500,
+          "imagen": "/img/catalogo/lounge/11-banco-goth-dinning-azul.png"
+        },
+        {
+          "id": "lounge-12",
+          "nombre": "BANCO GOTH DINNING VERDE",
+          "renta": 75,
+          "reposicion": 1500,
+          "imagen": "/img/catalogo/lounge/12-banco-goth-dinning-verde.png"
+        }
+      ]
+    },
+    {
+      "slug": "kids",
+      "wixAlias": "services-8-2",
+      "nombre": "KIDS",
+      "tituloHero": "CATÁLOGO KIDS",
+      "subtitulo": "",
+      "temaFondo": "rosa",
+      "imagenPortada": "/img/catalogo/portada-kids.png",
+      "imagenHero": "/img/heroes/hero-kids.png",
+      "subcategorias": [],
+      "productos": [
+        {
+          "id": "kids-1",
+          "nombre": "SILLA INFANTIL TIFFANY BLANCA",
+          "renta": 25,
+          "reposicion": 500,
+          "imagen": "/img/catalogo/kids/01-silla-infantil-tiffany-blanca.jpg"
+        },
+        {
+          "id": "kids-2",
+          "nombre": "SILLA INFANTIL PLEGABLE",
+          "renta": 20,
+          "reposicion": 500,
+          "imagen": "/img/catalogo/kids/02-silla-infantil-plegable.png"
+        },
+        {
+          "id": "kids-3",
+          "nombre": "MESA INFANTIL TABLÓN PARA MANTEL 1.20 X 0.65",
+          "renta": 45,
+          "reposicion": 350,
+          "imagen": "/img/catalogo/kids/03-mesa-infantil-tablon-para-mantel-1-20-x-0-65.png"
+        },
+        {
+          "id": "kids-4",
+          "nombre": "MANTEL BLANCO INFANTIL TABLÓN TERGAL",
+          "renta": null,
+          "reposicion": null,
+          "imagen": "/img/catalogo/kids/04-mantel-blanco-infantil-tablon-tergal.png"
+        },
+        {
+          "id": "kids-5",
+          "nombre": "MESA INFANTIL VINTAGE BLANCA 1.80 X 0.65",
+          "renta": 260,
+          "reposicion": 2000,
+          "imagen": "/img/catalogo/kids/05-mesa-infantil-vintage-blanca-1-80-x-0-65.png"
+        }
+      ]
+    },
+    {
+      "slug": "cubiertos",
+      "wixAlias": "s-projects-basic",
+      "nombre": "CUBIERTOS",
+      "tituloHero": "SELECCIÓN DE CUBIERTOS",
+      "subtitulo": "",
+      "temaFondo": "blanco",
+      "imagenPortada": "/img/catalogo/portada-cubiertos.png",
+      "imagenHero": "/img/heroes/hero-cubiertos.png",
+      "subcategorias": [
+        "Cucharas",
+        "Tenedores",
+        "Cuchillos"
+      ],
+      "productos": [
+        {
+          "id": "cubiertos-1",
+          "nombre": "CUCHARA POSTRE ORO SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cucharas",
+          "imagen": "/img/catalogo/cubiertos/01-cuchara-postre-oro-slim.png"
+        },
+        {
+          "id": "cubiertos-2",
+          "nombre": "CUCHARA POSTRE PLATA SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cucharas",
+          "imagen": "/img/catalogo/cubiertos/02-cuchara-postre-plata-slim.png"
+        },
+        {
+          "id": "cubiertos-3",
+          "nombre": "CUCHARA POSTRE ROSA MATTE SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cucharas",
+          "imagen": "/img/catalogo/cubiertos/03-cuchara-postre-rosa-matte-slim.png"
+        },
+        {
+          "id": "cubiertos-4",
+          "nombre": "CUCHARA SOPERA ORO SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cucharas",
+          "imagen": "/img/catalogo/cubiertos/04-cuchara-sopera-oro-slim.png"
+        },
+        {
+          "id": "cubiertos-5",
+          "nombre": "CUCHARA SOPERA PLATA SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cucharas",
+          "imagen": "/img/catalogo/cubiertos/05-cuchara-sopera-plata-slim.png"
+        },
+        {
+          "id": "cubiertos-6",
+          "nombre": "CUCHARA SOPERA ROSA MATTE SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cucharas",
+          "imagen": "/img/catalogo/cubiertos/06-cuchara-sopera-rosa-matte-slim.png"
+        },
+        {
+          "id": "cubiertos-7",
+          "nombre": "CUCHARA MANGO DE MADERA",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Cucharas",
+          "imagen": "/img/catalogo/cubiertos/07-cuchara-mango-de-madera.jpg"
+        },
+        {
+          "id": "cubiertos-8",
+          "nombre": "TENEDOR ORO SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Tenedores",
+          "imagen": "/img/catalogo/cubiertos/08-tenedor-oro-slim.png"
+        },
+        {
+          "id": "cubiertos-9",
+          "nombre": "TENEDOR PLATA VENECIA",
+          "renta": 7,
+          "reposicion": 60,
+          "subcategoria": "Tenedores",
+          "imagen": "/img/catalogo/cubiertos/09-tenedor-plata-venecia.jpg"
+        },
+        {
+          "id": "cubiertos-10",
+          "nombre": "TENEDOR PLATA SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Tenedores",
+          "imagen": "/img/catalogo/cubiertos/10-tenedor-plata-slim.png"
+        },
+        {
+          "id": "cubiertos-11",
+          "nombre": "TENEDOR ORO IMPORTADO",
+          "renta": 7,
+          "reposicion": 60,
+          "subcategoria": "Tenedores",
+          "imagen": "/img/catalogo/cubiertos/11-tenedor-oro-importado.jpg"
+        },
+        {
+          "id": "cubiertos-12",
+          "nombre": "TENEDOR MANGO DE MADERA",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Tenedores",
+          "imagen": "/img/catalogo/cubiertos/12-tenedor-mango-de-madera.jpg"
+        },
+        {
+          "id": "cubiertos-13",
+          "nombre": "TENEDOR ROSA MATTE SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Tenedores",
+          "imagen": "/img/catalogo/cubiertos/13-tenedor-rosa-matte-slim.png"
+        },
+        {
+          "id": "cubiertos-14",
+          "nombre": "CUCHILLO PLATA SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cuchillos",
+          "imagen": "/img/catalogo/cubiertos/14-cuchillo-plata-slim.png"
+        },
+        {
+          "id": "cubiertos-15",
+          "nombre": "CUCHILLO ORO IMPORTADO",
+          "renta": 7,
+          "reposicion": 60,
+          "subcategoria": "Cuchillos",
+          "imagen": "/img/catalogo/cubiertos/15-cuchillo-oro-importado.jpg"
+        },
+        {
+          "id": "cubiertos-16",
+          "nombre": "CUCHILLO ORO SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cuchillos",
+          "imagen": "/img/catalogo/cubiertos/16-cuchillo-oro-slim.png"
+        },
+        {
+          "id": "cubiertos-17",
+          "nombre": "CUCHILLO ROSA MATTE SLIM",
+          "renta": 8,
+          "reposicion": 35,
+          "subcategoria": "Cuchillos",
+          "imagen": "/img/catalogo/cubiertos/17-cuchillo-rosa-matte-slim.png"
+        },
+        {
+          "id": "cubiertos-18",
+          "nombre": "CUCHILLO PLATA VENECIA",
+          "renta": 7,
+          "reposicion": 60,
+          "subcategoria": "Cuchillos",
+          "imagen": "/img/catalogo/cubiertos/18-cuchillo-plata-venecia.jpg"
+        },
+        {
+          "id": "cubiertos-19",
+          "nombre": "CUCHILLO MANGO DE MADERA",
+          "renta": 4.5,
+          "reposicion": 35,
+          "subcategoria": "Cuchillos",
+          "imagen": "/img/catalogo/cubiertos/19-cuchillo-mango-de-madera.jpg"
+        }
+      ]
+    }
+  ]
+}

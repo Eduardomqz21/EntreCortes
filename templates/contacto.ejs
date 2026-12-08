@@ -1,0 +1,82 @@
+<%- include('partials/header', { bodyClass: 'page-contacto' }) %>
+
+<section class="contact-section">
+  <div class="container contact-container">
+    <h1 class="contact-title">CONTACTO</h1>
+
+    <div class="contact-columns">
+      <div class="contact-col">
+        <h2>Dirección</h2>
+        <a href="<%= sitio.contacto.mapaUrl %>" target="_blank" rel="noopener noreferrer" class="contact-underline-link">
+          <%= sitio.contacto.direccion %>
+        </a>
+      </div>
+
+      <div class="contact-col">
+        <h2>Email</h2>
+        <a href="mailto:<%= sitio.contacto.email %>"><%= sitio.contacto.email %></a>
+      </div>
+
+      <div class="contact-col">
+        <h2>Tel</h2>
+        <a href="tel:+<%= sitio.contacto.whatsappNumero %>"><%= sitio.contacto.telefonoTexto %></a>
+        <div class="contact-wa-wrap">
+          <a
+            href="https://wa.me/<%= sitio.contacto.whatsappNumero %>?text=<%= encodeURIComponent('Hola Entre Cortes Parrilla Urbana, me gustaría solicitar información para mi evento.') %>"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-red-cta"
+          >
+            ESCRIBIR POR WHATSAPP
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulario directo conectado a POST /api/contacto -->
+    <div class="contact-form-card">
+      <h3>Envíanos un mensaje directo</h3>
+      <form id="contactForm" class="dark-form" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="cNombre">Nombre *</label>
+            <input type="text" id="cNombre" name="nombre" required placeholder="Tu nombre completo" />
+          </div>
+          <div class="form-field">
+            <label for="cTelefono">Teléfono / WhatsApp</label>
+            <input type="tel" id="cTelefono" name="telefono" placeholder="33 1234 5678" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="cEmail">Correo electrónico</label>
+            <input type="email" id="cEmail" name="email" placeholder="correo@ejemplo.com" />
+          </div>
+          <div class="form-field">
+            <label for="cServicio">Servicio de interés</label>
+            <select id="cServicio" name="servicio">
+              <option value="Parrilladas">Parrilladas</option>
+              <option value="Banquete">Banquete</option>
+              <option value="Renta de Mobiliario y Cristalería">Renta de Mobiliario y Cristalería</option>
+              <option value="Servicios Adicionales">Servicios Adicionales</option>
+              <option value="Evento Completo">Evento Completo</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="cMensaje">Mensaje *</label>
+          <textarea id="cMensaje" name="mensaje" rows="4" required placeholder="Cuéntanos sobre tu evento (fecha aproximada, número de invitados, ubicación)..."></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-red-cta">ENVIAR MENSAJE</button>
+          <p class="form-status" id="contactStatus" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

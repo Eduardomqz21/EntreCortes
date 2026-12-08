@@ -1,0 +1,32 @@
+{
+  "cotizaciones": [
+    {
+      "folio": "EC-EUASS5",
+      "fechaRegistro": "2026-12-08T15:14:06.005Z",
+      "cliente": {
+        "nombre": "Jesus",
+        "telefono": "3328899145",
+        "email": "",
+        "fechaEvento": "",
+        "invitados": "",
+        "tipoEvento": "Parrillada / Reunión Social",
+        "notas": ""
+      },
+      "items": [
+        {
+          "id": "cristaleria-1",
+          "nombre": "Vaso High Ball",
+          "categoria": "CRISTALERÍA",
+          "cantidad": 1,
+          "rentaUnitaria": 4.5,
+          "reposicionUnitaria": 18,
+          "subtotalRenta": 4.5
+        }
+      ],
+      "totalRenta": 4.5,
+      "totalReposicion": 18,
+      "tienePorCotizar": false
+    }
+  ],
+  "mensajes": []
+}

@@ -1,0 +1,31 @@
+{
+  "name": "entre-cortes-parrilla",
+  "version": "1.0.0",
+  "description": "Aplicación web y API REST para Entre Cortes Parrilla Urbana — Catering a la Parrilla y Renta de Mobiliario",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "ejs",
+    "catering",
+    "parrilla",
+    "mobiliario",
+    "entre-cortes"
+  ],
+  "author": "Entre Cortes Parrilla Urbana",
+  "license": "ISC",
+  "dependencies": {
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0"
+  }
+}

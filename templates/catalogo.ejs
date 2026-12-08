@@ -1,0 +1,144 @@
+<%- include('partials/header', { bodyClass: 'page-catalogo tema-' + categoria.temaFondo }) %>
+
+<!-- SPLIT HERO 50/50 DE CATEGORÍA -->
+<section class="catalog-hero">
+  <div class="catalog-hero-media">
+    <img src="<%= categoria.imagenHero %>" alt="<%= categoria.tituloHero %>" />
+  </div>
+  <div class="catalog-hero-panel">
+    <h1><%= categoria.tituloHero %></h1>
+    <div class="catalog-hero-line"></div>
+    <% if (categoria.subtitulo) { %>
+      <p class="catalog-hero-subtitle"><%= categoria.subtitulo %></p>
+    <% } %>
+  </div>
+</section>
+
+<!-- BARRA DE FILTROS Y NAVEGACIÓN DE CATEGORÍAS -->
+<section class="catalog-toolbar-wrap tema-<%= categoria.temaFondo %>">
+  <div class="container">
+    <div class="catalog-toolbar">
+      <div class="catalog-subcats" role="tablist" aria-label="Filtrar subcategoría">
+        <% if (categoria.subcategorias && categoria.subcategorias.length) { %>
+          <button type="button" class="subcat-pill is-active" data-subcat="todas">
+            Todas (<%= categoria.productos.length %>)
+          </button>
+          <% categoria.subcategorias.forEach((sub) => { %>
+            <button type="button" class="subcat-pill" data-subcat="<%= sub %>">
+              <%= sub %>
+            </button>
+          <% }); %>
+        <% } else { %>
+          <span class="catalog-counter">
+            Mostrando <strong id="visibleCount"><%= categoria.productos.length %></strong> artículos
+          </span>
+        <% } %>
+      </div>
+
+      <div class="catalog-search-box">
+        <input
+          type="search"
+          id="catalogSearchInput"
+          placeholder="Buscar en <%= categoria.nombre.toLowerCase() %>..."
+          aria-label="Buscar producto"
+        />
+      </div>
+    </div>
+
+    <!-- Acceso rápido a todas las categorías (incluyendo Mantelería, Lounge y Kids) -->
+    <div class="quick-cats" aria-label="Otras categorías">
+      <% categorias.forEach((c) => { %>
+        <a href="/catalogo/<%= c.slug %>" class="quick-cat-link <%= c.slug === categoria.slug ? 'is-current' : '' %>">
+          <%= c.nombre %>
+        </a>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<!-- GRID DE PRODUCTOS -->
+<section class="catalog-grid-section tema-<%= categoria.temaFondo %>">
+  <div class="container">
+    <div class="products-grid" id="productsGrid">
+      <% categoria.productos.forEach((prod) => { %>
+        <article
+          class="product-card"
+          data-nombre="<%= prod.nombre.toLowerCase() %>"
+          data-subcat="<%= prod.subcategoria || '' %>"
+        >
+          <h2 class="product-title"><%= prod.nombre %></h2>
+          <div class="product-divider"></div>
+
+          <div class="product-image-box">
+            <img src="<%= prod.imagen %>" alt="<%= prod.nombre %>" loading="lazy" />
+          </div>
+
+          <ul class="product-specs">
+            <% if (prod.medida) { %>
+              <li>Medida: <span><%= prod.medida %></span></li>
+            <% } %>
+            <li>
+              Renta:
+              <span>
+                <%= typeof prod.renta === 'number' ? '$' + prod.renta : 'Por cotizar' %>
+              </span>
+            </li>
+            <li>
+              P. Reposición:
+              <span>
+                <%= typeof prod.reposicion === 'number' ? '$' + prod.reposicion + (prod.reposicionNota ? ' ' + prod.reposicionNota : '') : 'Por cotizar' %>
+              </span>
+            </li>
+          </ul>
+
+          <div class="product-actions">
+            <button
+              type="button"
+              class="btn-add-quote"
+              data-id="<%= prod.id %>"
+              data-nombre="<%= prod.nombre %>"
+              data-categoria="<%= categoria.nombre %>"
+              data-renta="<%= prod.renta !== null && prod.renta !== undefined ? prod.renta : '' %>"
+              data-reposicion="<%= prod.reposicion !== null && prod.reposicion !== undefined ? prod.reposicion : '' %>"
+              data-imagen="<%= prod.imagen %>"
+            >
+              + Agregar a cotización
+            </button>
+          </div>
+        </article>
+      <% }); %>
+    </div>
+
+    <p class="empty-search-msg" id="emptySearchMsg" hidden>
+      No se encontraron artículos que coincidan con tu búsqueda.
+    </p>
+  </div>
+</section>
+
+<!-- CARRUSEL EDITORIAL (CRISTALERÍA) -->
+<% if (categoria.carrusel && categoria.carrusel.length) { %>
+<section class="editorial-carousel" aria-label="Destacados de cristalería">
+  <div class="carousel-inner">
+    <button type="button" class="carousel-arrow prev" id="carouselPrev" aria-label="Anterior">&#10094;</button>
+
+    <div class="carousel-slides" id="carouselSlides">
+      <% categoria.carrusel.forEach((slide, idx) => { %>
+        <div class="carousel-slide <%= idx === 0 ? 'is-active' : '' %>">
+          <h3><%= slide.titulo %></h3>
+          <p><%= slide.texto %></p>
+        </div>
+      <% }); %>
+    </div>
+
+    <button type="button" class="carousel-arrow next" id="carouselNext" aria-label="Siguiente">&#10095;</button>
+  </div>
+
+  <div class="carousel-dots" id="carouselDots">
+    <% categoria.carrusel.forEach((_slide, idx) => { %>
+      <button type="button" class="carousel-dot <%= idx === 0 ? 'is-active' : '' %>" data-index="<%= idx %>" aria-label="Diapositiva <%= idx + 1 %>"></button>
+    <% }); %>
+  </div>
+</section>
+<% } %>
+
+<%- include('partials/footer') %>

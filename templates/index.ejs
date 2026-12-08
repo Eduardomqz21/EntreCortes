@@ -1,0 +1,52 @@
+<%- include('partials/header', { bodyClass: 'page-home' }) %>
+
+<!-- HERO PRINCIPAL -->
+<section class="hero-home" style="background-image: url('<%= sitio.hero.imagen %>');">
+  <div class="hero-home-overlay"></div>
+  <div class="hero-home-content">
+    <h1 class="hero-title"><%= sitio.hero.titulo %></h1>
+    <p class="hero-subtitle"><%= sitio.hero.subtitulo %></p>
+    <div class="hero-actions">
+      <a href="/servicios" class="btn-hero">CATERING</a>
+      <a href="#catalogo-1" class="btn-hero">INVENTARIO</a>
+    </div>
+  </div>
+</section>
+
+<!-- CATÁLOGO DE CATEGORÍAS -->
+<section class="home-catalog-section" id="catalogo-1">
+  <div class="container">
+    <div class="section-heading-dark">
+      <h2><%= sitio.catalogoTitulo %></h2>
+      <p><%= sitio.catalogoSubtitulo %></p>
+    </div>
+
+    <div class="category-grid">
+      <% categorias.forEach((cat) => { %>
+        <a href="/catalogo/<%= cat.slug %>" class="category-card">
+          <div class="category-card-frame">
+            <img src="<%= cat.imagenPortada %>" alt="<%= cat.nombre %>" loading="lazy" />
+          </div>
+          <span class="category-card-label"><%= cat.nombre %></span>
+          <span class="category-card-count"><%= cat.productos.length %> artículos</span>
+        </a>
+      <% }); %>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA DE EVENTOS Y PARRILLA -->
+<% if (galeria && galeria.length) { %>
+<section class="home-gallery-section" aria-label="Galería de eventos">
+  <div class="gallery-strip">
+    <% galeria.forEach((foto) => { %>
+      <figure class="gallery-item">
+        <img src="<%= foto.imagen %>" alt="<%= foto.titulo %>" loading="lazy" />
+        <figcaption><%= foto.titulo %></figcaption>
+      </figure>
+    <% }); %>
+  </div>
+</section>
+<% } %>
+
+<%- include('partials/footer') %>

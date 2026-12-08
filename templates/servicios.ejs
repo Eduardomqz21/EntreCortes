@@ -1,0 +1,39 @@
+<%- include('partials/header', { bodyClass: 'page-servicios' }) %>
+
+<!-- BANNER SUPERIOR DE SERVICIOS -->
+<section class="services-banner" style="background-image: url('<%= servicios.banner %>');">
+  <div class="services-banner-overlay"></div>
+  <div class="services-banner-content">
+    <h1><%= servicios.titulo %></h1>
+    <p><%= servicios.subtitulo %></p>
+  </div>
+</section>
+
+<!-- BLOQUES ALTERNADOS 50/50 -->
+<section class="services-splits">
+  <% servicios.secciones.forEach((sec, index) => { 
+       const waHref = `https://wa.me/${sitio.contacto.whatsappNumero}?text=${encodeURIComponent(sec.whatsappMensaje)}`;
+       const invertido = index % 2 === 1;
+  %>
+    <article class="service-split <%= invertido ? 'is-reversed' : '' %>" id="<%= sec.id %>">
+      <div class="service-media">
+        <img src="<%= sec.imagen %>" alt="<%= sec.titulo %>" loading="lazy" />
+      </div>
+      <div class="service-panel">
+        <div class="service-panel-inner">
+          <h2><%= sec.titulo %></h2>
+          <ul class="service-list">
+            <% sec.items.forEach((item) => { %>
+              <li><%= item %></li>
+            <% }); %>
+          </ul>
+          <a href="<%= waHref %>" target="_blank" rel="noopener noreferrer" class="btn-red-cta">
+            MAS INFORMACIÓN
+          </a>
+        </div>
+      </div>
+    </article>
+  <% }); %>
+</section>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,99 @@
+<%- include('partials/header', { bodyClass: 'page-cotizador' }) %>
+
+<section class="quote-hero">
+  <div class="container">
+    <h1>COTIZADOR DE MOBILIARIO</h1>
+    <p>Arma la lista de mobiliario, cristalería y mantelería para tu evento y envíala directamente a nuestro equipo.</p>
+  </div>
+</section>
+
+<section class="quote-main">
+  <div class="container quote-layout">
+    <!-- Lista de artículos agregados -->
+    <div class="quote-items-panel">
+      <div class="quote-panel-header">
+        <h2>Artículos seleccionados</h2>
+        <button type="button" class="btn-outline-dark" id="clearQuoteBtn">Vaciar lista</button>
+      </div>
+
+      <div id="quoteEmptyState" class="quote-empty">
+        <p>Aún no has agregado artículos a tu cotización.</p>
+        <div class="quick-cats">
+          <% categorias.forEach((c) => { %>
+            <a href="/catalogo/<%= c.slug %>" class="quick-cat-link"><%= c.nombre %></a>
+          <% }); %>
+        </div>
+      </div>
+
+      <div id="quoteList" class="quote-list"></div>
+
+      <div id="quoteTotals" class="quote-totals" hidden>
+        <div class="total-row">
+          <span>Subtotal estimado en renta:</span>
+          <strong id="totalRentaDisplay">$0.00 MXN</strong>
+        </div>
+        <div class="total-row muted">
+          <span>Valor referencial de reposición:</span>
+          <span id="totalReposicionDisplay">$0.00 MXN</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Formulario de solicitud -->
+    <div class="quote-form-panel">
+      <h2>Datos de tu evento</h2>
+      <form id="quoteForm" class="light-form" novalidate>
+        <div class="form-field">
+          <label for="qNombre">Nombre completo *</label>
+          <input type="text" id="qNombre" name="nombre" required placeholder="Ej. Mariana López" />
+        </div>
+
+        <div class="form-field">
+          <label for="qTelefono">Teléfono / WhatsApp *</label>
+          <input type="tel" id="qTelefono" name="telefono" required placeholder="Ej. 33 1845 1723" />
+        </div>
+
+        <div class="form-field">
+          <label for="qEmail">Correo electrónico</label>
+          <input type="email" id="qEmail" name="email" placeholder="correo@ejemplo.com" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="qFecha">Fecha del evento</label>
+            <input type="date" id="qFecha" name="fechaEvento" />
+          </div>
+          <div class="form-field">
+            <label for="qInvitados">Invitados aprox.</label>
+            <input type="number" id="qInvitados" name="invitados" min="1" max="5000" placeholder="Ej. 80" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="qTipo">Tipo de evento</label>
+          <select id="qTipo" name="tipoEvento">
+            <option value="Parrillada / Reunión Social">Parrillada / Reunión Social</option>
+            <option value="Boda">Boda</option>
+            <option value="XV Años / Cumpleaños">XV Años / Cumpleaños</option>
+            <option value="Evento Corporativo">Evento Corporativo</option>
+            <option value="Bautizo / Primera Comunión">Bautizo / Primera Comunión</option>
+            <option value="Otro">Otro</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="qNotas">Comentarios adicionales</label>
+          <textarea id="qNotas" name="notas" rows="3" placeholder="¿Te interesa también servicio de parrillada, banquete o meseros?"></textarea>
+        </div>
+
+        <button type="submit" class="btn-red-cta btn-full" id="submitQuoteBtn">
+          GENERAR COTIZACIÓN Y ENVIAR POR WHATSAPP
+        </button>
+
+        <div id="quoteResultBox" class="quote-result-box" hidden></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>

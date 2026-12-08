@@ -1,0 +1,48 @@
+{
+  "titulo": "SERVICIOS DE CATERING",
+  "subtitulo": "ORGANIZACIÓN DE EVENTOS Y BANQUETES A LA PARRILLA",
+  "banner": "/img/servicios/banner-servicios.jpg",
+  "secciones": [
+    {
+      "id": "parrilladas",
+      "titulo": "PARRILLADAS",
+      "descripcion": "Cortes selectos preparados al momento al calor de las brasas para que tus invitados vivan una experiencia inolvidable.",
+      "imagen": "/img/servicios/parrilladas.jpg",
+      "items": [
+        "Parrillada Mexicana",
+        "Tacos de Cortes",
+        "Cortes al Plato",
+        "Experiencias Personalizadas"
+      ],
+      "whatsappMensaje": "Me interesa información sobre sus servicios de parrilladas"
+    },
+    {
+      "id": "banquete",
+      "titulo": "BANQUETE",
+      "descripcion": "Opciones versátiles y elegantes diseñadas para bodas, eventos corporativos y celebraciones sociales.",
+      "imagen": "/img/servicios/banquete.jpg",
+      "items": [
+        "Buffet Formal de 1, 2 y 3 Tiempos",
+        "Buffet Italiano con Pizza a la Leña",
+        "Buffet de Antojitos Mexicanos",
+        "Mesa de Quesos y Charcutería",
+        "Desayunos y Brunch"
+      ],
+      "whatsappMensaje": "Me interesa información sobre sus servicios de Banquetes"
+    },
+    {
+      "id": "servicios-adicionales",
+      "titulo": "SERVICIOS ADICIONALES",
+      "descripcion": "Todo lo necesario para complementar tu celebración sin preocupaciones.",
+      "imagen": "/img/servicios/adicionales.png",
+      "items": [
+        "Organización de eventos",
+        "Personal operativo (meseros, barras, etc.)",
+        "Bebidas de bienvenida",
+        "Café gourmet",
+        "Renta de mobiliario"
+      ],
+      "whatsappMensaje": "Necesito información de los servicios adicionales"
+    }
+  ]
+}

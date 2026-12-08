@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= tituloPagina %> | <%= sitio.nombreCorto || 'Entre Cortes Parrilla Urbana' %></title>
+  <meta name="description" content="Entre Cortes Parrilla Urbana — Organización de eventos, catering y banquetes a la parrilla, y renta de mobiliario y cristalería en Zapopan, Jalisco." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=Jost:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="<%= typeof bodyClass !== 'undefined' ? bodyClass : '' %>">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand-logo" aria-label="<%= sitio.marca %>">
+        <img src="<%= sitio.logo %>" alt="<%= sitio.marca %>" width="172" height="90" />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <% navLinks.forEach((link) => { 
+               const activo = rutaActual === link.href;
+          %>
+            <li>
+              <a href="<%= link.href %>" class="nav-link <%= activo ? 'is-active' : '' %>">
+                <%= link.texto %>
+              </a>
+            </li>
+          <% }); %>
+          <li class="nav-cotizador-item">
+            <a href="/cotizador" class="nav-cotizador-btn <%= rutaActual === '/cotizador' ? 'is-active' : '' %>">
+              <span>COTIZAR</span>
+              <span class="cotizador-badge" id="navCotizadorCount">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="site-main">
